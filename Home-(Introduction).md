@@ -10,10 +10,11 @@ Recommended Gear : Iron (Unenchanted)
 
 Important Drops/Loot: Stormvier Ingots, Stormvier Rapier
 
+Has Locator Item Or can be used with a locate command: No.
 
 ![2024-11-01_16 18 44](https://github.com/user-attachments/assets/987ae963-e492-485e-b24b-d0653ce09eb5)
 
-The Rotten Hold looks like a castle covered in varying foliage and has a pretty distinct generation. There will always be the main center of it that will lead to the lower dungeon, but the side pieces are randomly assorted. Players should clear the upper areas first to see if they can handle below in the dungeon.
+The Rotten Hold looks like a castle covered in varying foliage and has a pretty distinct generation. There will always be the main center of it that will lead to the lower dungeon, but the side pieces are randomly assorted. Players should clear the upper areas first to see if they can handle below in the dungeon. This dungeon is semi-common and can generate in most biomes with the most notable exceptions being cold and ocean biomes.
 
 ![2024-11-05_13 18 55](https://github.com/user-attachments/assets/4aa86c06-547d-447d-be97-1cf8aaeac42f)
 
