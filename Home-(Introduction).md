@@ -30,5 +30,13 @@ In the main part of the castle you'll find a few trapdoors that lead to a lower 
 
 The most common items that can be found from these chests are great early game starting materials along with the chance of more iron, stormvier shards, and the slight chance of getting an enchanted book.
 
+### Key and Boss Room
 
+![2025-01-23_14 45 23](https://github.com/user-attachments/assets/1af1abc3-2343-47ce-a594-5622629dcad9)
+
+Above is a picture of what the key room looks like, it'll just be found at the end of any hall way and will always hold a key to the Boss Room.
+
+![2025-01-23_14 45 47](https://github.com/user-attachments/assets/55b31c3a-c194-4010-ae3d-9a62ceef6c01)
+
+The Boss room, picture above is where the key will be used. The boss being the Fallen Stormvier, a more elite version of the Stormvier and has some magical abilities in it's second phase. The reward for slaying this boss is 2-4 Stormvier Ingots, 1-2 Diamonds, and the Stormvier Rapier.
 
