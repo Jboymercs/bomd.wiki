@@ -60,6 +60,6 @@ The Void Blossom Cave can be found from the surface via this small Stonebrick an
 
 ![2025-01-19_22 58 07](https://github.com/user-attachments/assets/076ee768-0d9c-45dd-a20c-7170dc8a1e06)
 
-Upon reaching closer to the arena the boss will spawn. You'll see it's boss bar appear on your HUD. From once you reach the arena it's pretty straight forward. But you might want to check the Void Blossom's Mechanics for more details on defeating this boss.
+Upon reaching closer to the arena the boss will spawn. You'll see it's boss bar appear on your HUD. From once you reach the arena it's pretty straight forward. But you might want to check the [Void Blossom's](https://github.com/Jboymercs/bomd/wiki/Void-Blossom-Cave#boss-void-blossom) Mechanics for more details on defeating this boss.
 
 
