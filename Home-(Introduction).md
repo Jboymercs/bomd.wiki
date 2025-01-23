@@ -40,3 +40,26 @@ Above is a picture of what the key room looks like, it'll just be found at the e
 
 The Boss room, picture above is where the key will be used. The boss being the [Fallen Stormvier](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#boss-fallen-stormvier), a more elite version of the Stormvier and has some magical abilities in it's second phase. The reward for slaying this boss is 2-4 Stormvier Ingots, 1-2 Diamonds, and the Stormvier Rapier. See [Rotten Hold Items](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#items) for more information.
 
+## Void Blossom Cave
+
+Difficulty: Moderate
+
+Recommended Gear : Diamond (Unenchanted)
+
+Dungeon Location: Any biome that is not a cold or ocean biome.
+
+Dungeon Rarity: Rare
+
+Important Drops/Loot: Void Thorns, Crystal Fruit
+
+Has Locator Item Or can be used with a locate command: Yes.
+
+![2024-08-21_00 09 33](https://github.com/user-attachments/assets/a87edfc3-7188-473a-9574-55c5c4cc3d53)
+
+The Void Blossom Cave can be found from the surface via this small Stonebrick and Lush Structure. However most times they can be obscured via other terrain or trees. It is best to use the Void Lily to take you to a Void Blossom Cave for better accuracy. Upon finding one, you'll want to dig down around 15-16 blocks away from the surface part of the structure (If you wish to avoid fall damage) when dropping into the Void Blossom's Arena.
+
+![2025-01-19_22 58 07](https://github.com/user-attachments/assets/076ee768-0d9c-45dd-a20c-7170dc8a1e06)
+
+Upon reaching closer to the arena the boss will spawn. You'll see it's boss bar appear on your HUD. From once you reach the arena it's pretty straight forward. But you might want to check the Void Blossom's Mechanics for more details on defeating this boss.
+
+
