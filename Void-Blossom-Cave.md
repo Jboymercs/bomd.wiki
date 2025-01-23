@@ -10,6 +10,40 @@
 
 **Drops:** 2-3 Void Thorns, 2-5 Crystal Fruit, 1 Frozen Soul Star
 
-**Behaviour:** When spawned, it does not move from its current position nor can be moved. the Boss will immediately target players that enter it's arena. This boss will also attack faster the more players that are around.
+**Behaviour:** When spawned, it does not move from its current position nor can be moved. the Boss will immediately target players that enter it's arena. This boss will also attack faster the more players that are around. This boss does have all the Boss Systems included. This boss if too close to it will deal immediate damage to you via its thorns.
 
-**Attack Pattern:** With a shield and trident, the Stormvier has many attacks that can disable shields. Typically whenever it thrusts it is an attack that disables shields. The Stormvier can only be hurt from the front when it is currently doing an attack except for the long distance shield bash. Or when it is locked into doing an attack, the player can sidestep behind it and get some damage in that way.
+**Attack Pattern:** The Void Blossom uses large timed AOE attacks mostly, such as the attack that will spawn several rows of spikes in a pattern. Being easy to dodge if you're reading the bosses moves. As well as smaller single attacks that can be dodge easily.
+
+**75% Health Attacks:** The boss will unlock the spore bomb, where the Void Blossom will rear its head and release a Spore Bomb, when the Spore Bomb impacts it will spawn an AOE dealing damage and inflicting fast Poison on its targets.
+
+**50% Health Attacks:** The Void Blossom will have one new attack where it will dispense bladed petals in an arc three times at the target. While another function the boss can do is summon Mini-Void Blossoms.
+
+**Other Mechanics:** This boss when hitting 75%->50%->25% Health it will spawn Void Flowers around the arena. These flowers will lock the bosses health at that percentage until all of them are removed. Sometimes these flowers will spawn with a cage around them, you can either build above to break the flower or break the cage with any tool or your fist. Below is what health to how many flowers will spawn.
+
+* 75% Health -> 5 Flowers Spawn
+* 50% Health -> 7 Flowers Spawn
+* 25% Health -> 9 Flowers Spawn
+
+The Flowers will always spawn at pre-determined positions in the arena, roughly a circle around the boss.
+
+Upon defeating the Void Blossom, it's head will drop down and the loot will drop from the boss. Therefore concluding the battle.
+
+# (M) Mini Void Blossom
+
+
+![2025-01-23_15 52 33](https://github.com/user-attachments/assets/b2ea0698-2ccd-4b12-a19d-68efde45cfed)
+
+**Health:** 40
+
+**Attack Damage:** 8
+
+**Armor:** 4
+
+**Drops:** None.
+
+**Behaviour:** This minion can only be spawned via the Void Blossom and any of them remaining when the boss dies they will perish as well. These minions only move via underground travel making them unable to be hurt. However once they are in ranged of you they will pop up and do attacks.
+
+**Attack Pattern:** The Mini Void Blossom when in range will do either of two attacks, one it will do a slam attack launching the player far or it will shoot a thorn dealing intense Poison damage. Mini Void Blossoms can only be hurt when they are above ground, when they move they will go below ground.
+
+
+
