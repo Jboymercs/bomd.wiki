@@ -22,7 +22,7 @@ The Rotten Hold looks like a castle covered in varying foliage and has a pretty 
 
 ![2024-11-05_13 18 55](https://github.com/user-attachments/assets/4aa86c06-547d-447d-be97-1cf8aaeac42f)
 
-The main enemies found within the Rotten Hold are the Stormvier, Knights hollowed out from within. Just shells of what they use to be.
+The main enemies found within the Rotten Hold are the [Stormvier](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#m-ancient-stormvier), Knights hollowed out from within. Just shells of what they use to be.
 
 ![2024-11-05_02 12 15](https://github.com/user-attachments/assets/1ab413b9-6ee1-4e6f-9bb9-94b803cec767)
 
