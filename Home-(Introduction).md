@@ -56,7 +56,7 @@ Has Locator Item Or can be used with a locate command: Yes.
 
 ![2024-08-21_00 09 33](https://github.com/user-attachments/assets/a87edfc3-7188-473a-9574-55c5c4cc3d53)
 
-The Void Blossom Cave can be found from the surface via this small Stonebrick and Lush Structure. However most times they can be obscured via other terrain or trees. It is best to use the Void Lily to take you to a Void Blossom Cave for better accuracy. Upon finding one, you'll want to dig down around 15-16 blocks away from the surface part of the structure (If you wish to avoid fall damage) when dropping into the Void Blossom's Arena.
+The Void Blossom Cave can be found from the surface via this small Stonebrick and Lush Structure. However most times they can be obscured via other terrain or trees. It is best to use the [Void Lily](https://github.com/Jboymercs/bomd/wiki/Void-Blossom-Cave#items) to take you to a Void Blossom Cave for better accuracy. Upon finding one, you'll want to dig down around 15-16 blocks away from the surface part of the structure (If you wish to avoid fall damage) when dropping into the Void Blossom's Arena.
 
 ![2025-01-19_22 58 07](https://github.com/user-attachments/assets/076ee768-0d9c-45dd-a20c-7170dc8a1e06)
 
