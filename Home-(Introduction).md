@@ -38,5 +38,5 @@ Above is a picture of what the key room looks like, it'll just be found at the e
 
 ![2025-01-23_14 45 47](https://github.com/user-attachments/assets/55b31c3a-c194-4010-ae3d-9a62ceef6c01)
 
-The Boss room, picture above is where the key will be used. The boss being the Fallen Stormvier, a more elite version of the Stormvier and has some magical abilities in it's second phase. The reward for slaying this boss is 2-4 Stormvier Ingots, 1-2 Diamonds, and the Stormvier Rapier.
+The Boss room, picture above is where the key will be used. The boss being the [Fallen Stormvier](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#boss-fallen-stormvier), a more elite version of the Stormvier and has some magical abilities in it's second phase. The reward for slaying this boss is 2-4 Stormvier Ingots, 1-2 Diamonds, and the Stormvier Rapier.
 
