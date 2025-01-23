@@ -83,7 +83,7 @@ The Frozen Castle is a very rare dungeon that holds many different and unique ch
 
 ![2025-01-07_20 49 28](https://github.com/user-attachments/assets/d99350fa-085a-41f4-88df-3fc681c5351b)
 
-This dungeon is quite massive and full of secret areas to explore, however it is also full of [Draugrs](https://github.com/Jboymercs/bomd/wiki/Frozen-Castle#m-frostborn-draugr) and Wyrks. Which can make for some tricky encounters.
+This dungeon is quite massive and full of secret areas to explore, however it is also full of [Draugrs](https://github.com/Jboymercs/bomd/wiki/Frozen-Castle#m-frostborn-draugr) and [Wyrks](https://github.com/Jboymercs/bomd/wiki/Frozen-Castle#m-frost-wyrk). Which can make for some tricky encounters.
 
 ### Key and Boss Room
 
