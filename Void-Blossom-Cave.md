@@ -45,5 +45,16 @@ Upon defeating the Void Blossom, it's head will drop down and the loot will drop
 
 **Attack Pattern:** The Mini Void Blossom when in range will do either of two attacks, one it will do a slam attack launching the player far or it will shoot a thorn dealing intense Poison damage. Mini Void Blossoms can only be hurt when they are above ground, when they move they will go below ground.
 
+# Items
+
+![void_thorns](https://github.com/user-attachments/assets/8f3c94c9-832e-4cdf-a79c-86571fa350c6) Void Thorns: A crafting material used in combination with other recipes, however a Void Dagger can immediately be made with these.
+
+![crystal_fruit](https://github.com/user-attachments/assets/e7de89eb-8e81-4d9f-a764-98ca59dabf1e) Crystal Fruit: A food item that restores 5 Hunger Points and has a Saturation of 1. This food item gives Regeneration 2 for 15 seconds and Resistance for 20 seconds.
+
+![void_dagger](https://github.com/user-attachments/assets/12e7e0f5-c58b-455c-b21a-36082d2617b1) Void Dagger: A weapon that when right clicked, launches a fan of 5 Void Thorns dealing damage and Poison to any entities. This dagger is also very fast in attack speed and does 6 damage base.
+
+# Blocks
+
+![void_lily](https://github.com/user-attachments/assets/d9a414ce-17d3-4e3b-8e1d-6d3156cb5216) Void Lily: used to locate the Void Blossom's Cave, can be found in the Rotten Hold or crafted with Allium and a Pink Dye.
 
 
