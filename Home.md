@@ -93,4 +93,4 @@ Above is where you'll find the key, specifically in the chest at one end of the 
 
 ![2025-01-14_14 55 55](https://github.com/user-attachments/assets/c97d515d-edfd-4a3d-81f3-1695e01b472a)
 
-The boss room will be one of the biggest and more open rooms in the entire dungeon, holding the key block in the center of it. Here is where you'll fight the Ancient Wyrk for it's various drop items.
+The boss room will be one of the biggest and more open rooms in the entire dungeon, holding the key block in the center of it. Here is where you'll fight the [Ancient Wyrk](https://github.com/Jboymercs/bomd/wiki/Frozen-Castle#boss-ancient-wyrk) for it's various drop items.
