@@ -69,5 +69,4 @@
 
 ![knight_stone](https://github.com/user-attachments/assets/9b254477-e493-4977-95ee-f620e4d5f7f7) Stormvier Decoration Block: Can be crafted via a Stormvier Shard and two Stonebrick Slabs underneath.
 
-
-
+![void_lily](https://github.com/user-attachments/assets/da0de3bd-31b2-47c9-9d2a-de15f8d05e75) Void Lily: Can be found rarely within Rotten Hold, This item will help you track a later game bosses structure.
