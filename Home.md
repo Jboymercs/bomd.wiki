@@ -89,7 +89,7 @@ This dungeon is quite massive and full of secret areas to explore, however it is
 
 ![2025-01-23_16 18 29](https://github.com/user-attachments/assets/32c623c2-aee4-4984-90cc-7836ead1f144)
 
-Above is where you'll find the key, specifically in the chest at one end of the bridge. Below the key room will always be a more opened up room. Another way to know that you've found the key room is if Draugr Champion spawns below it. This key room is also connected with one of the towers on the surface which could also be a good way of locating it.
+Above is where you'll find the key, specifically in the chest at one end of the bridge. Below the key room will always be a more opened up room. Another way to know that you've found the key room is if [Draugr Champion](https://github.com/Jboymercs/bomd/wiki/Frozen-Castle#mb-frostborn-draugr-champion) spawns below it. This key room is also connected with one of the towers on the surface which could also be a good way of locating it.
 
 ![2025-01-14_14 55 55](https://github.com/user-attachments/assets/c97d515d-edfd-4a3d-81f3-1695e01b472a)
 
