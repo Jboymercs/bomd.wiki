@@ -63,4 +63,34 @@ The Void Blossom Cave can be found from the surface via this small Stonebrick an
 
 Upon reaching closer to the arena the boss will spawn. You'll see it's boss bar appear on your HUD. From once you reach the arena it's pretty straight forward. But you might want to check the [Void Blossom's](https://github.com/Jboymercs/bomd/wiki/Void-Blossom-Cave#boss-void-blossom) Mechanics for more details on defeating this boss.
 
+## Frozen Castle
 
+Difficulty: Hard
+
+Recommended Gear : Diamond (Enchanted)
+
+Dungeon Location: Only Cold and Snowy Biomes
+
+Dungeon Rarity: Very Rare
+
+Important Drops/Loot: Draugr Ingots, Wyrk Crystals, Ancient Wyrk Anima
+
+Has Locator Item Or can be used with a locate command: Yes.
+
+![2025-01-22_20 37 08](https://github.com/user-attachments/assets/782c0a1d-94c1-4d4a-bc81-e89a575268e2)
+
+The Frozen Castle is a very rare dungeon that holds many different and unique challenges compared to the other dungeons. This dungeon can be located using a Frozen Soul Star that will drop from a Void Blossom. Upon crossing the dungeon you'll notice many shattered towers dug into the surface. Entering one of these towers will drop you down multiple levels into the lower and main part of the dungeon.
+
+![2025-01-07_20 49 28](https://github.com/user-attachments/assets/d99350fa-085a-41f4-88df-3fc681c5351b)
+
+This dungeon is quite massive and full of secret areas to explore, however it is also full of Draugrs and Wyrks. Which can make for some tricky encounters.
+
+### Key and Boss Room
+
+![2025-01-23_16 18 29](https://github.com/user-attachments/assets/32c623c2-aee4-4984-90cc-7836ead1f144)
+
+Above is where you'll find the key, specifically in the chest at one end of the bridge. Below the key room will always be a more opened up room. Another way to know that you've found the key room is if Draugr Champion spawns below it. This key room is also connected with one of the towers on the surface which could also be a good way of locating it.
+
+![2025-01-14_14 55 55](https://github.com/user-attachments/assets/c97d515d-edfd-4a3d-81f3-1695e01b472a)
+
+The boss room will be one of the biggest and more open rooms in the entire dungeon, holding the key block in the center of it. Here is where you'll fight the Ancient Wyrk for it's various drop items.
