@@ -14,7 +14,7 @@
 
 **Attack Pattern:** Draugrs are very slow and have long wind up times, Draugr's will do simple melee attacks. The only mechanic is ones with Shields, Draugrs will be able to block all frontal attacks unless they are attacking. Very much like the Ancient Stormvier.
 
-# Frostborn Draugr Ranger
+# (M) Frostborn Draugr Ranger
 
 ![2025-01-23_16 39 02](https://github.com/user-attachments/assets/4f2262dd-57ab-4ea1-8454-4400699f507f)
 
@@ -30,7 +30,7 @@
 
 **Attack Pattern:** Draugrs Rangers are very slow and there main attack is using a bow to shoot arrows at the player. If the player pressures them too much with close range the Ranger will attempt to teleport away a short distance while giving nearby players Blindness for a few seconds.
 
-# Frostborn Draugr Champion
+# (MB) Frostborn Draugr Champion
 
 ![2025-01-23_16 42 52](https://github.com/user-attachments/assets/5807f462-eb2c-4fc7-a4a7-47c77396467d)
 
