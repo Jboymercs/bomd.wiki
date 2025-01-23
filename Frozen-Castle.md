@@ -66,7 +66,7 @@
 
 **Attack Pattern:** Preferring Ranged, the Wyrk will charge up a Frost Bullet then to be fired at the Player. If the player gets too close the Wyrk will try to use an AOE attack to keep distance from the player.
 
-(Friendly) Frost Wyrk
+### (Friendly) Frost Wyrk
 
 ![2025-01-23_17 11 48](https://github.com/user-attachments/assets/87745029-2d29-4b26-a71b-2c678171155a)
 
