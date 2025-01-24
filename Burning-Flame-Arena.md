@@ -28,7 +28,7 @@
 
 **Drops:** Greatsword of Ambition, 5-8 Enflamed Meat, 1-4 Flame Metal Scraps
 
-**Behaviour:** The boss will play an intro animation upon entering the key into the key block. This bosses main gimmick is fast and devastating attacks. Along with other mechanics such as dodging, blocking, and using healing potions occasionally. All Boss System rules apply to this boss.
+**Behaviour:** The boss will play an intro animation upon entering the key into the key block. This bosses main gimmick is fast and devastating attacks. Along with other mechanics such as dodging, blocking, and using healing potions occasionally. All [Boss System](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) rules apply to this boss.
 
 **Attack Pattern:** This boss is one to be taken cautious with, it has over a dozen styles of attacks, and mainly relies on its sword and Flame Magic to deal damage to it's target. The boss will also use the release flame ability to release a projectile that tracks the player's location and follows them. Being prepared for this boss is a must.
 
