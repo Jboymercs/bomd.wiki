@@ -22,4 +22,14 @@
 
 **Pro Tip:** It is good to memorize the color and sigil of what each attack does when the Lich begins an attack, it'll help prepare you for incoming attacks or for when the Lich starts combining the colors into combos.
 
+# Items
+
+![soul_star](https://github.com/user-attachments/assets/5f6b7943-98cc-449c-b750-787fe63d9129) Soul Stars: Dropped by Undead Mobs after defeating the Knight of Burning Flame. These items can help guide you to the Lich's Tower and as well are used to summon it.
+
+![ancient_mana](https://github.com/user-attachments/assets/74afc941-eae9-4325-bedb-90d9e029b7dd) Ancient Anima: Dropped by the Night Lich and used to craft some of the Lich's Equipment and other boss related items.
+
+![endless_pearl](https://github.com/user-attachments/assets/149a7d4d-ecd2-465b-957c-09fdc5ec3b1d) Charged Enderpearl: Crafted with an Ancient Anima, A Void Thorn, A Wyrk Crystal, and a Enderpearl. This item is an infinite Enderpearl that gives Resistance upon teleporting.
+
+
+
 
