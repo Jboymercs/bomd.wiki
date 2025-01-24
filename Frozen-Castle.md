@@ -44,7 +44,7 @@
 
 **Drops:** 3-7 Bones, 2-3 Frostborn Ingots, 1-3 Wyrk Shards
 
-**Behaviour:** Champions are mini-boss class mobs that should NOT be taken lightly. They rely on slow and hard hitting attacks. Boss Systems apply to this entity with the exception of the Boss Reset System.
+**Behaviour:** Champions are mini-boss class mobs that should NOT be taken lightly. They rely on slow and hard hitting attacks. [Boss Systems](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) apply to this entity with the exception of the Boss Reset System.
 
 **Attack Pattern:** Champions attacks range from long range AOE attacks to area denial, up close they will have swings that can decimate the players health in half, but are easily dodgeable. All melee attacks from the Champion disable shields. When getting too far from the Champion the champion will attempt to do one of two attacks. One is where it slams both axes on the ground causing a massive magic wave to go in the direction the Champion is facing. The second is the Champion will slam one axe causing a small magic wave to spawn and then the Champion will teleport before the target destroying blocks in its path for a swing attack.
 
@@ -96,7 +96,7 @@
 
 **Drops:** 3 Ancient Wyrk Anima, 1-3 Wyrk Crystals, 1-2 Wyrk Shards
 
-**Behaviour:** The boss will play an intro animation upon entering the key into the key block. This bosses main gimmick is it's slow and heavy attacks, much like the Draugr Champion along with a few chaotic area attacks.
+**Behaviour:** The boss will play an intro animation upon entering the key into the key block. This bosses main gimmick is it's slow and heavy attacks, much like the Draugr Champion along with a few chaotic area attacks. All [Boss System](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) rules apply.
 
 **Attack Pattern:** The Ancient Wyrk uses a lot of AOE attacks for it's close range attacks. While when getting far, the Ancient Wyrk will use a frost bullet barrage or several magic waves. One notable attack used throughout the entire fight is when the boss will get up on its two back legs and then roll in the direction of the player, shooting out small magic waves out of the side of it.
 
