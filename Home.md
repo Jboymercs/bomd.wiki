@@ -119,7 +119,7 @@ On the right hand side, the giant bigger structure is where the boss is found.
 
 ![2024-09-19_19 22 19](https://github.com/user-attachments/assets/b2c76ade-5de7-4b76-a7db-765ffef1b1a1)
 
-Above is another picture of what the Boss Room looks like, the Pyre in the middle is where you'll insert the key gained from the dungeon.
+Above is another picture of what the Boss Room looks like, the Pyre in the middle is where you'll insert the key gained from the dungeon to spawn the Knight of Burning Flame.
 
 There is a dedicated Key room to the dungoen, by interacting with the Gold and Red Netherbrick blocks, they'll unlock new pathways into diferent areas. However, the chances are is that you'll come across the key (Flame of Ambition) before you come across the key room as the key does have a chance to add extra spawns throughout the dungeons chests.
 
