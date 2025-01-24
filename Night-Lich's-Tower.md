@@ -32,6 +32,8 @@
 
 ![endless_pearl](https://github.com/user-attachments/assets/149a7d4d-ecd2-465b-957c-09fdc5ec3b1d) Charged Enderpearl: Crafted with an Ancient Anima, A Void Thorn, A Wyrk Crystal, and a Enderpearl. This item is an infinite Enderpearl that gives Resistance upon teleporting.
 
+![wyrk_snack](https://github.com/user-attachments/assets/4deb889b-4a10-4a64-8b20-697e8610df3d) The Survivor's Endless Hunger: Crafted with a Ancient Anima, a Ancient Wyrk Anima, and a Wyrk Crystal. This item allows you to eat from it without consuming the item. It instead will take from the Item's durability which is 200. This food item refills 6 Hunger Points and a saturation level of 0.6.
+
 
 
 
