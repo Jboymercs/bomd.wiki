@@ -23,4 +23,4 @@ Below are some highlights of what the mod aims to do.
 
 # Porting to Future Versions
 
-I've been slow on the progress, but yes I do plan on porting to future versions with this project. Cutting out things like the Void Blossom realistically is gonna be the only thing. While renaming and giving the Night Lich a new structure. Porting will go full force once the mod is complete, essentially in 3 more content updates.
+I've been slow on the progress, but yes I do plan on porting to future versions with this project. Cutting out things like the Void Blossom realistically is gonna be the only thing. While renaming and giving the Night Lich a new structure. Porting will go full force once the mod is complete, essentially in 3 more content updates. Initially the plan is porting to 1.20.1 Forge, and from there switching to NeoForge following that version.
