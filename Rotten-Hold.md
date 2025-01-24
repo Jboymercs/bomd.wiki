@@ -42,7 +42,7 @@
 
 **Drops:** 2-4 Stormvier Ingots, 1-2 Diamonds, Stormvier Rapier
 
-**Behaviour:** When spawned it will play an introduction animation before attacking the player. This boss does have all the systems regarding Boss Systems.
+**Behaviour:** When spawned it will play an introduction animation before attacking the player. This boss does have all the systems regarding [Boss Systems](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems).
 
 **Attack Pattern:** The first phase of the Fallen Stormvier mostly consists of attacks similar to the Galvonizer, with the addition of a small AOE attack. Where the boss will bring its arms in and green particles will emit from the boss before spreading its arms and dealing damage and knocking any players away from it. The range of this AOE is roughly 3 blocks from the boss.
 
