@@ -94,3 +94,34 @@ Above is where you'll find the key, specifically in the chest at one end of the 
 ![2025-01-14_14 55 55](https://github.com/user-attachments/assets/c97d515d-edfd-4a3d-81f3-1695e01b472a)
 
 The boss room will be one of the biggest and more open rooms in the entire dungeon, holding the key block in the center of it. Here is where you'll fight the [Ancient Wyrk](https://github.com/Jboymercs/bomd/wiki/Frozen-Castle#boss-ancient-wyrk) for it's various drop items.
+
+## Burning Flame Arena
+
+Difficulty: Hard
+
+Recommended Gear : Diamond (High Enchanted)
+
+Dungeon Location: Only in the Nether
+
+Dungeon Rarity: Rare
+
+Important Drops/Loot: Aberrant Mana, Flame Metal Scraps, Enflamed Meat
+
+Has Locator Item Or can be used with a locate command: No.
+
+![2024-09-14_04 38 55](https://github.com/user-attachments/assets/e146349e-3ef9-43dd-8309-a87aca36047e)
+
+The Burning Flame Arena is a dungeon that spawns in the Nether. You'll want to be somewhere within y - 70 to get on level with it. as It does spawn in the upper parts of the Nether. This dungeon is also massive and quite maze like to traverse through. Throughout the dungeon there will be several Aberrant Spirits that spawn within it along with chests of goodies.
+
+On the right hand side, the giant bigger structure is where the boss is found.
+
+### Key and Boss Room
+
+![2024-09-19_19 22 19](https://github.com/user-attachments/assets/b2c76ade-5de7-4b76-a7db-765ffef1b1a1)
+
+Above is another picture of what the Boss Room looks like, the Pyre in the middle is where you'll insert the key gained from the dungeon.
+
+There is a dedicated Key room to the dungoen, by interacting with the Gold and Red Netherbrick blocks, they'll unlock new pathways into diferent areas. However, the chances are is that you'll come across the key (Flame of Ambition) before you come across the key room as the key does have a chance to add extra spawns throughout the dungeons chests.
+
+
+
