@@ -28,7 +28,13 @@
 
 ![ancient_mana](https://github.com/user-attachments/assets/74afc941-eae9-4325-bedb-90d9e029b7dd) Ancient Anima: Dropped by the Night Lich and used to craft some of the Lich's Equipment and other boss related items.
 
+![red_ancient_mana](https://github.com/user-attachments/assets/4f6d4900-1ca5-4e44-a3c2-30c8e18100ff) Inflamed Ancient Anima: Crafted with an Ancient Anima, 3 Aberrant Mana, and a Flame Metal Scrap. This item is used to make one of the Lich's Weapons.
+
 ![endless_pearl](https://github.com/user-attachments/assets/149a7d4d-ecd2-465b-957c-09fdc5ec3b1d) Charged Enderpearl: Crafted with an Ancient Anima, A Void Thorn, A Wyrk Crystal, and a Enderpearl. This item is an infinite Enderpearl that gives Resistance upon teleporting.
+
+
+
+
 
 
 
