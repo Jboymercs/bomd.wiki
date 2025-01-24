@@ -123,5 +123,24 @@ Above is another picture of what the Boss Room looks like, the Pyre in the middl
 
 There is a dedicated Key room to the dungoen, by interacting with the Gold and Red Netherbrick blocks, they'll unlock new pathways into diferent areas. However, the chances are is that you'll come across the key (Flame of Ambition) before you come across the key room as the key does have a chance to add extra spawns throughout the dungeons chests.
 
+## Night Lich's Tower
 
+Difficulty: Very Hard
 
+Recommended Gear : Flame Metal (Enchanted)
+
+Dungeon Location: Every biome except ones that are OCEAN, or MAGICAL.
+
+Dungeon Rarity: Rare
+
+Important Drops/Loot: Ancient Anima
+
+Has Locator Item Or can be used with a locate command: Yes.
+
+![2024-12-03_20 39 52](https://github.com/user-attachments/assets/185edf5a-5bfe-41d9-a4f8-ebad70cc875a)
+
+This tower has different Biome Variants, One for regular spawning, and the rest are Sandy, Icy, and Overgrown variants that spawn in the respective biome for theme. You may have found the tower, but getting the keys to unlocking the boss are a different story. You'll want to have the achievement for defeating the Knight of Burning Flame to obtain Soul Stars. Soul Stars will drop from Undead mobs after getting the achievement. By then using them will they take you to the nearest Lich Tower are used in the Pedestals in the middle floor of the tower to summon the Night Lich.
+
+![2024-12-13_23 08 13](https://github.com/user-attachments/assets/a49d4264-9c09-4b24-8926-84b8f7671c25)
+
+There are some requirements when summoning the boss with the Soul Stars. You must have at least 4 Soul Stars and it must be night time in order to summon it successfully. 
