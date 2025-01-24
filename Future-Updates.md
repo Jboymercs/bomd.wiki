@@ -11,3 +11,16 @@ I'd like to start off that not all of these or maybe none of these ideas will ma
 - Hellion Devil. A demon that uses cloning techniques to trick players. Similar to the Illusioner but a bit more interactive such as the demons act on there own. maybe some marking on there head to tell the difference, or maybe different colors on there heads to represent the level of the clone. maybe no mark means the clone can't do damage or be hurt, while ones with a yellow insignia can do damage but can disappear in one hit. using techniques, the devil is more a trickster magic caster.
 
 -The indefinitive one. A model I made awhile back, basically it'll be a demi-god in best of terms. the boss will wield an assortment of weapons and use multiple magic types. Definietly has end game boss levels of attacks and combos. dungeon could be found in the sky, maybe the boss gatekeeps end portal creation or something of that nature? To start the boss you'll need to insert 4 different boss drops acquired from the other BOMD + DA dungeons.
+
+# Goals of the Mod
+Below are some highlights of what the mod aims to do.
+
+* Flesh out the world with intricate and unique structures, each having a dedicated boss to them. Not every one of them needs to be a dungeon crawl, but atleast a boss and some items to be gained from it. I would like the default spawning of these structures to be placed in a way or hit a certain spot that manny other mods don't touch. ie. Rotten Hold being an early game specific dungeon. The Frozen castle being a snow dungeon. the Burning Flame Arena being a Nether dungeon.
+
+* Items (particularly weapons) should fit a playstyle or goal in mind in what they can be used for, things like the Void Dagger, even though its an early-mid game item. It can still hold up to some of the later game stuff such as the Knight of Burning Flame for its fast style of attacking and the Poison affects that boss. Or another option being the opposite counterpart, the Champion's Axe. With its slow swing, half of its damage pierces armor also making effective against the Knight of Burning Flame
+
+* Bosses that bring style and life to minecrafts progression.
+
+# Porting to Future Versions
+
+I've been slow on the progress, but yes I do plan on porting to future versions with this project. Cutting out things like the Void Blossom realistically is gonna be the only thing. While renaming and giving the Night Lich a new structure. Porting will go full force once the mod is complete, essentially in 3 more content updates.
