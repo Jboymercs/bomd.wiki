@@ -44,6 +44,27 @@
 
 ![flame_metal_scrap](https://github.com/user-attachments/assets/476f2637-3623-4c0f-b0c0-284357b8b767) Flame Metal Scrap: Used to make the armor, Enflamed Meat and the Inflamed Ancient Mana.
 
-![ambition_sword](https://github.com/user-attachments/assets/0cf25d5e-5806-4849-b53b-aa2590af339b) Greatsword of Ambition: Drops from the Knight of Burning Flame. This sword has a moderate slow attack speed that does 10 damage. When right clicking the sword will launch a AOE, with the range of that AOE increasing if the player is wearing a full set of Flame Metal.
+![enflamed_meat](https://github.com/user-attachments/assets/a49b200b-4f0a-4476-be57-6c943616a612) Enflamed Meat: Can be crafted via A Flame Metal Scrap and 8 Steak. Gives 10 hunger points and gives a Saturation level of 0.8. This item gives a minute of Fire Resistance upon eating.
+
+![ambition_sword](https://github.com/user-attachments/assets/0cf25d5e-5806-4849-b53b-aa2590af339b) Greatsword of Ambition: Drops from the Knight of Burning Flame. This sword has a moderate slow attack speed that does 10 damage. When right clicking the sword will launch a AOE.
+
+![flame_helmet](https://github.com/user-attachments/assets/30462a16-8049-4c51-bef7-f21229d5c8e9) Flame Metal Helmet: Crafted with 2 Stormvier Ingots, 2 Aberrant Mana, and 1 Flame Metal Scrap. Full set bonus gives Fire Resistance and boosts the AOE range of the Greatsword of Ambition.
+
+![flame_chestplate](https://github.com/user-attachments/assets/266a549d-4cfd-42e7-bd22-0f3a8fc2e444) Flame Metal Chestplate: Crafted with 2 Stormvier Ingots, 5 Aberrant Mana, and 1 Flame Metal Scrap. Full set bonus gives Fire Resistance and boosts the AOE range of the Greatsword of Ambition.
+
+![flame_leggings](https://github.com/user-attachments/assets/91e77c60-2a6b-41a1-a0e6-ba602610ca36) Flame Metal Leggings: Crafted with 2 Stormvier Ingots, 4 Aberrant Mana, and 1 Flame Metal Scrap. Full set bonus gives Fire Resistance and boosts the AOE range of the Greatsword of Ambition.
+
+![flame_boots](https://github.com/user-attachments/assets/acf21059-fb79-4d38-ab27-cf6ed2717801) Flame Metal Boots: Crafted with 2 Stormvier Ingots, and 2 Aberrant Mana. Full set bonus gives Fire Resistance and boosts the AOE range of the Greatsword of Ambition.
+
+# Blocks
+
+![fire_stone](https://github.com/user-attachments/assets/f487c160-3c63-44c0-ac2c-ef18931e09db) Fiery Stonebrick: Found only in the Burning Flame Arena, includes the full set of blocks for this. The lit version with Gold/Orange Bits in it have a chance to drop various Nether orientated loot such as Enflamed Meat, Blaze Rods, Magma Cream, and Nether Wart.
+
+![inactive_change_block](https://github.com/user-attachments/assets/d476d802-8f1c-4b90-ac1b-33d7924061a8) Red Netherbrick Door: A block that when right clicked goes hollow allowing players to pass through. Can be crafted with  7 Red Netherbrick, A Gold Ingot, and redstone dust.
+
+
+
+
+
 
 
