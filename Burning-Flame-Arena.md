@@ -44,3 +44,6 @@
 
 ![flame_metal_scrap](https://github.com/user-attachments/assets/476f2637-3623-4c0f-b0c0-284357b8b767) Flame Metal Scrap: Used to make the armor, Enflamed Meat and the Inflamed Ancient Mana.
 
+![ambition_sword](https://github.com/user-attachments/assets/0cf25d5e-5806-4849-b53b-aa2590af339b) Greatsword of Ambition: Drops from the Knight of Burning Flame. This sword has a moderate slow attack speed that does 10 damage. When right clicking the sword will launch a AOE, with the range of that AOE increasing if the player is wearing a full set of Flame Metal.
+
+
