@@ -130,8 +130,6 @@ Frostborn Champion Axe: Crafted with 4 Frostborn Ingots, a Wyrk Crystal, and a s
 
 ![wyrk_totem](https://github.com/user-attachments/assets/1a386fae-3946-4ad8-abc1-eb3eb9e6ba1b) Wyrk Elemental Totem: Crafted with a Frostborn Ingot, a Ancient Wyrk Anima, and a Wyrk Crystal. This item allows you to summon a Friendly Wyrk to aid you.
 
-![wyrk_snack](https://github.com/user-attachments/assets/4deb889b-4a10-4a64-8b20-697e8610df3d) The Survivor's Endless Hunger: Crafted with a Frostborn Shard, a Ancient Wyrk Anima, and a Wyrk Crystal. This item allows you to eat from it without consuming the item. It instead will take from the Item's durability which is 175. This food item refills 6 Hunger Points and a saturation level of 0.6.
-
 ![wyrk_staff](https://github.com/user-attachments/assets/a6f8bf64-3ed1-4188-89f6-688c3c20bc39) Ancient Wyrk Staff: Crafted with 2 Ancient Wyrk Anima, 2 Wyrk Crystals, and a Stick. This staff when right clicked will shoot Frost Bullets from it, dealing 5 damage and Slowness to any entities. While Sneaking and holding right click will charge up a lazer. The lazer deals more damage based on how long you hold it. With the minimum time being 3 seconds and 12 damage, and the maximum time being 11 seconds and 32 damage.
 
 ![wyrk_helmet](https://github.com/user-attachments/assets/8c4f4013-8c9e-4680-800a-d89108fb6fc3) Ancient Wyrk Helmet: Crafted with 3 Wyrk Crystals, and 2 Ancient Wyrk Anima. This helmet blocks any Slowness from being applied to the user when worn. Full set bonus has a chance to give Regeneration for a few seconds when taking damage, with the chance increasing the lower your health is.
