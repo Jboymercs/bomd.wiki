@@ -10,7 +10,7 @@
 
 **Drops:** 2-3 Void Thorns, 2-5 Crystal Fruit, 1 Frozen Soul Star
 
-**Behaviour:** When spawned, it does not move from its current position nor can be moved. the Boss will immediately target players that enter it's arena. This boss will also attack faster the more players that are around. This boss does have all the Boss Systems included. This boss if too close to it will deal immediate damage to you via its thorns.
+**Behaviour:** When spawned, it does not move from its current position nor can be moved. the Boss will immediately target players that enter it's arena. This boss will also attack faster the more players that are around. This boss does have all the [Boss Systems](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) included. This boss if too close to it will deal immediate damage to you via its thorns.
 
 **Attack Pattern:** The Void Blossom uses large timed AOE attacks mostly, such as the attack that will spawn several rows of spikes in a pattern. Being easy to dodge if you're reading the bosses moves. As well as smaller single attacks that can be dodge easily.
 
