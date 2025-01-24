@@ -111,7 +111,7 @@ Has Locator Item Or can be used with a locate command: No.
 
 ![2024-09-14_04 38 55](https://github.com/user-attachments/assets/e146349e-3ef9-43dd-8309-a87aca36047e)
 
-The Burning Flame Arena is a dungeon that spawns in the Nether. You'll want to be somewhere within y - 70 to get on level with it. as It does spawn in the upper parts of the Nether. This dungeon is also massive and quite maze like to traverse through. Throughout the dungeon there will be several Aberrant Spirits that spawn within it along with chests of goodies.
+The Burning Flame Arena is a dungeon that spawns in the Nether. You'll want to be somewhere within y - 70 to get on level with it. as It does spawn in the upper parts of the Nether. This dungeon is also massive and quite maze like to traverse through. Throughout the dungeon there will be several [Aberrant Spirits](https://github.com/Jboymercs/bomd/wiki/Burning-Flame-Arena#m-aberrant-spirit) that spawn within it along with chests of goodies.
 
 On the right hand side, the giant bigger structure is where the boss is found.
 
