@@ -38,6 +38,20 @@
 
 ![spear_weapon](https://github.com/user-attachments/assets/8f2cbc8f-fdd4-4650-81a3-97fd0980986f) Spear of the Soulless Warrior: Crafted with an Inflamed Ancient Anima, a Stick and a Gold Ingot. When Right Clicking you will shoot a line of short ranged magic projectiles, and upon sneaking and right clicking you will cause a 5 block AOE to immediately occur around you. Does 8 Attack Damage with a slightly faster attack cool down that the other.
 
+![lich_helmet](https://github.com/user-attachments/assets/1ecd2796-c268-4841-9eb7-f838f33174f4) Crown of the Soulless: Crafted with an Ancient Anima, 2 Stormvier Ingots, and 2 Leather. This helmet negates Poison being applied to the player and as well vastly improves the damage of abilities done by the Soulless Spears (Both of the Warrior and of the Mage).
+
+# Blocks
+
+![gloom_brick](https://github.com/user-attachments/assets/3e987f27-a980-4c9d-b208-dc31f507bf7c) Petrogloom: Has all the variants like the Chilled Version and can be crafted. It can be obtained from the Lich's Tower, Frozen Castle, and even spawns in veins underground.
+
+![levitation_block_side](https://github.com/user-attachments/assets/7a89a21f-d51e-4b77-9b6c-659e53b4f638) Levitation Altar: Crafted with an Ancient Anima and 8 Petrogloom Bricks. This Altar when not powered will give nearby mobs Levitation. When Powered it will give nearby players Levitation.
+
+
+
+
+
+
+
 
 
 
