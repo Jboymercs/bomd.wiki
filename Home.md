@@ -155,7 +155,7 @@ Dungeon Location: Overworld in the Sky, Excluding Mountain Biomes
 
 Dungeon Rarity: Very Rare
 
-Important Drops/Loot: Divine Mana, Litic Ingots, High King's Blessing
+Important Drops/Loot: Divine Mana, Litic Ingots, Crumble Berries, High King's Blessing
 
 Has Locator Item Or can be used with a locate command: Yes.
 
