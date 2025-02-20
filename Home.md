@@ -144,3 +144,23 @@ This tower has different Biome Variants, One for regular spawning, and the rest 
 ![2024-12-13_23 08 13](https://github.com/user-attachments/assets/a49d4264-9c09-4b24-8926-84b8f7671c25)
 
 There are some requirements when summoning the boss with the Soul Stars. You must have at least 4 Soul Stars and it must be night time in order to summon it successfully. 
+
+## High Court City
+
+Difficulty: Very Hard
+
+Recommended Gear : Flame Metal (High Enchanted)
+
+Dungeon Location: Overworld in the Sky, Excluding Mountain Biomes
+
+Dungeon Rarity: Very Rare
+
+Important Drops/Loot: Divine Mana, Litic Ingots, High King's Blessing
+
+Has Locator Item Or can be used with a locate command: Yes.
+
+![2025-02-11_11 44 12](https://github.com/user-attachments/assets/5693ec24-b69a-4fc6-a143-eee95190269a)
+
+The High Court City is a very rare and the most difficult dungeon currently in the mod. There are several environmental hazards found here, such as the structure being in the sky. The mobs wielding Light, and Storm Magic, capable of knocking players right off the structure. As well as Gargoyles throwing potions of Poison, Slowness, or Weakness at there targets. The player should have the best of the best in terms of what the mod can offer in gear and classes up to this point. 
+
+
