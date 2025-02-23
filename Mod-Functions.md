@@ -29,5 +29,7 @@ You can use the locate command to help find some of the structures faster. It'll
 /locateBOMD. All the structures that can be located and there command name are listed below.
 
 Void Blossom Cave : /locateBOMD BlossomCave
+
 Frozen Castle : /locateBOMD FrozenCastle
+
 Night Lich's Tower : /locateBOMD NightLichTower
