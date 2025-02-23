@@ -22,3 +22,12 @@ This page covers global or things attached to entities such as Boss Scaling.
 This part is mostly too include specific stuff tied to events.
 
 * Soul Stars will not drop for the Player when they slay an undead mobs and don't have the achievement for slaying the Knight of Burning Flame.
+
+# Commands & Resources
+
+You can use the locate command to help find some of the structures faster. It'll be with
+/locateBOMD. All the structures that can be located and there command name are listed below.
+
+Void Blossom Cave : /locateBOMD BlossomCave
+Frozen Castle : /locateBOMD FrozenCastle
+Night Lich's Tower : /locateBOMD NightLichTower
