@@ -172,7 +172,7 @@ Finding the Key room is as simple as looking for a building that looks like this
 
 ![2025-03-10_23 33 36](https://github.com/user-attachments/assets/762ab3b6-68d7-44fb-98fd-58309630313a)
 
-As for the Boss room, it will always be located relatively center of the whole structure, being a open and flat area where a key block will sit in the middle of the arena. Here is where the key will be used.
+As for the Boss room, it will always be located relatively center of the whole structure, being a open and flat area where a key block will sit in the middle of the arena. Here is where the key will be used to summon the [High King.](https://github.com/Jboymercs/bomd/wiki/High-Court-City#boss-the-high-king-of-the-sky)
 
 
 
