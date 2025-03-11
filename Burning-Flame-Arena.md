@@ -58,7 +58,7 @@
 
 # Blocks
 
-![fire_stone](https://github.com/user-attachments/assets/f487c160-3c63-44c0-ac2c-ef18931e09db) Fiery Stonebrick: Found only in the Burning Flame Arena, includes the full set of blocks for this. The lit version with Gold/Orange Bits in it have a chance to drop various Nether orientated loot such as Enflamed Meat, Blaze Rods, Magma Cream, and Nether Wart.
+![fire_stone](https://github.com/user-attachments/assets/70e150fd-5c23-4b7f-bf98-9002e867ce94) Fiery Stonebrick: Found only in the Burning Flame Arena, includes the full set of blocks for this. The lit version with Gold/Orange Bits in it have a chance to drop various Nether orientated loot such as Enflamed Meat, Blaze Rods, Magma Cream, and Nether Wart.
 
 ![inactive_change_block](https://github.com/user-attachments/assets/d476d802-8f1c-4b90-ac1b-33d7924061a8) Red Netherbrick Door: A block that when right clicked goes hollow allowing players to pass through. Can be crafted with  7 Red Netherbrick, A Gold Ingot, and redstone dust.
 
