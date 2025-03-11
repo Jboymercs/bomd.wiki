@@ -107,7 +107,7 @@ Dungeon Rarity: Rare
 
 Important Drops/Loot: Aberrant Mana, Flame Metal Scraps, Enflamed Meat
 
-Has Locator Item Or can be used with a locate command: No.
+Has Locator Item Or can be used with a locate command: Yes.
 
 ![2024-09-14_04 38 55](https://github.com/user-attachments/assets/e146349e-3ef9-43dd-8309-a87aca36047e)
 
@@ -161,6 +161,19 @@ Has Locator Item Or can be used with a locate command: Yes.
 
 ![2025-02-11_11 44 12](https://github.com/user-attachments/assets/5693ec24-b69a-4fc6-a143-eee95190269a)
 
-The High Court City is a very rare and the most difficult dungeon currently in the mod. There are several environmental hazards found here, such as the structure being in the sky. The mobs wielding Light, and Storm Magic, capable of knocking players right off the structure. As well as Gargoyles throwing potions of Poison, Slowness, or Weakness at there targets. The player should have the best of the best in terms of what the mod can offer in gear and classes up to this point. 
+The High Court City is a very rare and the most difficult dungeon currently in the mod. There are several environmental hazards found here, such as the structure being in the sky. The mobs wielding Light, and Storm Magic, capable of knocking players right off the structure. As well as Gargoyles throwing potions of Poison, Slowness, or Weakness at there targets. The player should have the best of the best in terms of what the mod can offer in gear and classes up to this point.
+
+## Locating The Key & Boss Room
+
+![2025-03-10_23 31 42](https://github.com/user-attachments/assets/13adcb27-7a61-4e33-be3b-7bab61fc1487)
+
+Finding the Key room is as simple as looking for a building that looks like this, within it you'll find the key. However it'll most likely be heavily guarded by either of the High Court Knights.
+
+
+![2025-03-10_23 33 36](https://github.com/user-attachments/assets/762ab3b6-68d7-44fb-98fd-58309630313a)
+
+As for the Boss room, it will always be located relatively center of the whole structure, being a open and flat area where a key block will sit in the middle of the arena. Here is where the key will be used.
+
+
 
 
