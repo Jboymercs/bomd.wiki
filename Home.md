@@ -161,7 +161,7 @@ Has Locator Item Or can be used with a locate command: Yes.
 
 ![2025-02-11_11 44 12](https://github.com/user-attachments/assets/5693ec24-b69a-4fc6-a143-eee95190269a)
 
-The High Court City is a very rare and the most difficult dungeon currently in the mod. There are several environmental hazards found here, such as the structure being in the sky. The mobs wielding Light, and Storm Magic, capable of knocking players right off the structure. As well as Gargoyles throwing potions of Poison, Slowness, or Weakness at there targets. The player should have the best of the best in terms of what the mod can offer in gear and classes up to this point.
+The High Court City is a very rare and the most difficult dungeon currently in the mod. There are several environmental hazards found here, such as the structure being in the sky. The mobs wielding Light, and Storm Magic, capable of knocking players right off the structure. As well as [Gargoyles](https://github.com/Jboymercs/bomd/wiki/High-Court-City#m-farum-gargoyle) throwing potions of Poison, Slowness, or Weakness at there targets. The player should have the best of the best in terms of what the mod can offer in gear and classes up to this point.
 
 ## Locating The Key & Boss Room
 
