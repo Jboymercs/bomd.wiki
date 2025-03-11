@@ -2,7 +2,7 @@
 
 ![2024-09-20_22 06 00](https://github.com/user-attachments/assets/f7e27cfb-7c61-46ac-84c9-900dc5da1464)
 
-**Health:** 35
+**Health:** 30
 
 **Attack Damage:** 8
 
@@ -13,6 +13,23 @@
 **Behaviour:** Spirits will switch between a melee mode and a ranged mode, alternating there attacks making them tricky to deal with how fast they move. Additionally Spirits will target Zombie Pigmen.
 
 **Attack Pattern:** When the spirit is in a melee mode, it can do one of two moves. One which is a basic swing, and the other being a spin attack that does severe damage to players. While the spirit is in ranged mode, it will use a magic staff to shoot Projectiles that explode upon impact.
+
+# (M) Incendium Spirit
+
+![2025-03-10_23 40 02](https://github.com/user-attachments/assets/8bc3eabe-0489-45e1-9726-5bf247e3ab72)
+
+
+**Health:** 45
+
+**Attack Damage:** 14
+
+**Armor:** 16
+
+**Drops:** 0-1 Inflamed Meat, 0-1 Incendium Core
+
+**Behaviour:** These mobs will typically do a few melee attacks before entering a defensive state where they will do dashes spawning multiple AOE's.
+
+**Attack Pattern:** Incendium Spirits are quite dangerous and chaotic. They will switch between two modes, One where they will do melee and AOE attacks and then the other where they will not be able to be damaged and dash around the player spawning AOE's. However there downfall is there speed, they are quite slow compared to the Aberrant Spirits. But in turn are quite deadly and have more health. They are not as common as Aberrant Spirits within the Burning Flame Dungeon.
 
 # (Boss) Knight of Burning Flame
 
@@ -38,11 +55,15 @@
 
 # Items
 
-![ambition_flame](https://github.com/user-attachments/assets/a196e69d-fdc3-4d4e-922f-738f2900f9d2) Flame of Ambition: This item is used to summon the Knight of Burning Flame. Can be found throughout the dungeon multiple times.
+![flame_locator](https://github.com/user-attachments/assets/7506257f-e3d4-47d6-bb3a-0bc8d2a16fe7) Spark of Ambition: Used to locate the Burning Flame Arena. Made with 4 Stormvier Shards, 3 Blaze Rods, and 2 Nether Quartz.
+
+![ambition_flame](https://github.com/user-attachments/assets/ae89df6d-dc76-4990-9d5e-8ef7f4f336ab) Flame of Ambition: This item is used to summon the Knight of Burning Flame. Can be found throughout the dungeon multiple times.
+
+![incendium_core](https://github.com/user-attachments/assets/ab52a016-315d-4c75-9e18-f123425ada3f) Incendium Core: Used in various Crafting Recipes and dropped from Incendium Spirits.
 
 ![abberrant_eye](https://github.com/user-attachments/assets/70833e49-698d-49cf-a92a-3e19dd34a706) Aberrant Mana: Used in several of the Flame Metal's set crafting recipes and other recipes.
 
-![flame_metal_scrap](https://github.com/user-attachments/assets/476f2637-3623-4c0f-b0c0-284357b8b767) Flame Metal Scrap: Used to make the armor, Enflamed Meat and the Inflamed Ancient Mana.
+![flame_metal_scrap](https://github.com/user-attachments/assets/08664da4-2a7a-4a99-8fc2-fd953e5aa08c) Flame Metal Scrap: Used to make the armor, Enflamed Meat and the Inflamed Ancient Mana.
 
 ![enflamed_meat](https://github.com/user-attachments/assets/a49b200b-4f0a-4476-be57-6c943616a612) Enflamed Meat: Can be crafted via A Flame Metal Scrap and 8 Steak. Gives 10 hunger points and gives a Saturation level of 0.8. This item gives a minute of Fire Resistance upon eating.
 
