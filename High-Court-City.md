@@ -138,3 +138,55 @@
 * You'll know when a small AOE of lightning occurs when the boss swings it's sword spear, as you'll hear a sound queue different from regular melee attacks.
 
 * The High King has the same sound queue for when its about to do a very punishing attack just like the Knight of Burning Flame.
+
+
+# Items
+
+![sky_locator](https://github.com/user-attachments/assets/b0bdd494-db19-4b75-91f6-f64e8e123dc8) Orb of Light: Used to locate the High Court City, made with 2 Iron Ingots, 1 Gold Ingot, 1 Stormvier Ingot, and blazer powder.
+
+![rope](https://github.com/user-attachments/assets/cc55697f-ce27-4e2a-9f90-5c693c9187ef) Farum Rope: Made with a piece of Leather and 2 pieces of String.
+
+![light_mana](https://github.com/user-attachments/assets/eb7ff99f-a871-43d4-8cf2-b88c6170f2b8) Divine Mana: Resource used in several recipes, dropped from Gargoyles.
+
+![divine_scroll](https://github.com/user-attachments/assets/63dda491-57f0-4c83-99c0-144bfb61b6f5) Divine Scroll: Made with 2 Divine Mana and 3 paper, used in several more advanced crafting recipes.
+
+![lightning_shard](https://github.com/user-attachments/assets/be84b95d-2e7f-41c4-b00b-b6d0f18f4c44) Lithic Shard: Dropped from the High Court knights, used to make Lithic Ingots.
+
+![lightning_ingot](https://github.com/user-attachments/assets/36cb7b84-5ede-4a2a-926b-75d47645d361) Lithic Ingots: Used in the armors and weapons from the High Court City.
+
+![dragon_scale](https://github.com/user-attachments/assets/2c1f09b2-59f5-49f6-ab00-9be1214d5d92) High Dragon Scales: Dropped from the boss and used for mainly the Dragon Scourage equipment.
+
+![divine_metal](https://github.com/user-attachments/assets/91f14085-68a1-4b63-b0f8-bf47f1caec67) Divine Metal Scrap: Dropped from the boss and used for making the various recipes.
+
+![crumble_berries](https://github.com/user-attachments/assets/b25e92ab-f715-41d2-a894-d82ce8b7f029) Crumble Berries: Has a shortened eating time, and gives Absorption for 1 minute, and Speed for 30 seconds. Found only in the High Court City.
+
+![king_aid](https://github.com/user-attachments/assets/27c1016a-e3a8-4f62-abfb-d466e9a49777) King's Aid: Summons a Friendly Halbider to the player, made with 4 Rah Void Cores, 1 High Dragon Scales, 1 Divine Metal Scraps, and 1 Ancient Wyrk Anima.
+
+![dragon_bow](https://github.com/user-attachments/assets/159dea00-2a95-4df6-8051-f7358ecc9de8) Dragon Scourage Bow: A bow that only uses Golden Tracking Arrows and has very high damage. Made with 3 High Dragon Scales and 3 Farum Rope.
+
+![sky_arrow](https://github.com/user-attachments/assets/c3671b8f-b1bf-41ce-a81d-9744e7cba159) Golden Tracking Arrow: Used for the Dragon Scourage Bow, and made with 1 Divine Mana, 1 Stick, and 1 Feather.
+
+Dragon Scourage Shield: When in offhand, it'll give a +4 Max Health. Made with 1 High Dragon Scales, 1 Lithic Ingots, 1 Divine mana, and 4 Wood of any type.
+
+Divine Sword Spear: Has two various different abilities. Made with 2 Divine Metal Scraps, 1 Lithic Ingots, 1 Divine Scroll, and a Blaze Rod. Does 10.5 Attack Damage.
+
+Bloodied Sword Spear; Has two various different abilities. Made with 1 Divine Metal Scraps, 1 Lithic Ingots, 1 Divine Scroll, 1 Blaze Rod, and a Inflamed Ancient Anima. Does 11 Attack Damage.
+
+Lithic Clawed Glove: Shoots a fan of projectiles, when having another one in the offhand it will decrease cooldown, increase damage, and give speed when below 75% Health. Made with 3 Divine Mana, 1 Void Rah Core, 1 Divine Metal Scraps, 1 High Dragon Scales, and a piece of Leather.
+
+# Blocks
+
+![lightning_lantern](https://github.com/user-attachments/assets/75ecd73c-a5b3-4aa5-a84a-9f29843b0d7f) Farum Lantern: A new lighting source found in the High Court City. Made with 3 Iron Nugges, 1 Divine Mana, and 1 Farum Bricks
+
+![city_brick](https://github.com/user-attachments/assets/e9c7cb7e-700f-4da7-b854-f5e2ba026b52) Farum Bricks: A whole new building block set that has several variants, stairs, slabs, and walls. The main building block used in the High Court City.
+
+![gold_city_brick](https://github.com/user-attachments/assets/9fd2e304-ebdc-4de5-bbdf-1f90889e6ff2) Gilded Farum Bricks: Another building block mostly used in the roof tiles of the High Court City.
+
+
+
+
+
+
+
+
+
