@@ -1,3 +1,74 @@
+# (M) Farum Gargoyle
+
+![2025-03-10_22 40 35](https://github.com/user-attachments/assets/12c4fa1f-3cd1-4b27-a450-c121467dffc8)
+
+
+**Health:** 40
+
+**Attack Damage:** 18
+
+**Armor:** 7
+
+**Drops:** 0-1 Divine Mana
+
+**Behaviour:** Flying Mob that can sometimes wield various dangerous potions.
+
+**Attack Pattern:** Gargoyles are very common and focus on melee oriented attacks. There is a chance that they'll be holding a potion that can be (Weakness, Poison, Slowness) and will try to throw it at the player once close enough. However after throwing it they cannot throw another one. Gargoyles are basic in there attack patterns but are quite numerous in the High Court City. Each one making the risk stack higher and higher.
+
+
+# (M) Elder Farum Gargoyle
+
+![2025-03-10_22 41 07](https://github.com/user-attachments/assets/b9187b18-6295-4613-86f2-ab1448e8b962)
+
+
+**Health:** 35
+
+**Attack Damage:** 18
+
+**Armor:** 7
+
+**Drops:** 0-1 Divine Mana
+
+**Behaviour:** Ground Mob that prefers to keep there distance from players.
+
+**Attack Pattern:** Although much more rarer than there counterpart, these creatures specialized in ranged combat. Either casting Light Rings towards the player or using there special ability of the tracking laser. To escape the tracking laser, the player must keep being on the move until the laser fires off. Once getting close these gargoyles are quite easy to deal with.
+
+
+# (M) High Court Halbidier
+
+![2025-03-10_22 52 26](https://github.com/user-attachments/assets/97466e2b-7859-4103-aaa2-f22a5f6588ee)
+
+
+**Health:** 95
+
+**Attack Damage:** 30
+
+**Armor:** 16
+
+**Drops:** 1-4 Lithic Shards
+
+**Behaviour:** Elite melee class mob that has some magic combinations in its attacks.
+
+**Attack Pattern:** dealing with either of knights in the High Court City is risky nonetheless, Both knights are quite calculating and are good preparations for the boss of the dungeon. Mastering there attacks is crucial. For this knight specifically, when being too far they will summon 3 lightning strikes that will predict the players position based on the players movement. When Close to the Halbidier, it will release different flurries of melee attacks. Some of those attacks summoning lightning after the attack is performed. Another major attack the Halbidier does is a storm stomp, that will launch the player upwards and cause the player to take fall damage.
+
+# (M) High Court Sword Seeker
+
+![2025-03-10_22 57 24](https://github.com/user-attachments/assets/05fa7fa3-85e9-4956-9c7a-e244600f014f)
+
+
+**Health:** 95
+
+**Attack Damage:** 30
+
+**Armor:** 16
+
+**Drops:** 0-1 Divine Mana
+
+**Behaviour:** Elite ranged/melee class mob that has minimal magic combinations in its attacks.
+
+**Attack Pattern:** As mentioned in the Halbidier, dealing with either of these knights is a risk. This knight is a jack of all trades, master of none. When being far away from this knight, it will pull out a bow and shoot tracking arrows that are fast and do a good amount of damage. Making them excellent snipers due to there far range. When getting close to them, they will pull out a sword and shield and take a more defensive post. Still having some of the lightning magic as the Halbidier does, but not as deadly.
+
+
 # (Boss) The High King of the Sky
 
 ![2025-03-06_22 53 12](https://github.com/user-attachments/assets/970137b5-9951-41b4-8821-fc3110ee3575)
