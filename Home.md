@@ -167,7 +167,7 @@ The High Court City is a very rare and the most difficult dungeon currently in t
 
 ![2025-03-10_23 31 42](https://github.com/user-attachments/assets/13adcb27-7a61-4e33-be3b-7bab61fc1487)
 
-Finding the Key room is as simple as looking for a building that looks like this, within it you'll find the key. However it'll most likely be heavily guarded by either of the High Court Knights.
+Finding the Key room is as simple as looking for a building that looks like this, within it you'll find the key. However it'll most likely be heavily guarded by either of the [High Court Knights.](https://github.com/Jboymercs/bomd/wiki/High-Court-City#m-high-court-halbidier)
 
 
 ![2025-03-10_23 33 36](https://github.com/user-attachments/assets/762ab3b6-68d7-44fb-98fd-58309630313a)
