@@ -117,7 +117,7 @@ On the right hand side, the giant bigger structure is where the boss is found.
 
 ### Key and Boss Room
 
-![2024-09-19_19 22 19](https://github.com/user-attachments/assets/b2c76ade-5de7-4b76-a7db-765ffef1b1a1)
+![2025-03-10_23 51 37](https://github.com/user-attachments/assets/d653f468-28a7-4726-9627-97f7d4df5273)
 
 Above is another picture of what the Boss Room looks like, the Pyre in the middle is where you'll insert the key gained from the dungeon to spawn the [Knight of Burning Flame](https://github.com/Jboymercs/bomd/wiki/Burning-Flame-Arena#boss-knight-of-burning-flame).
 
