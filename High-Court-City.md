@@ -142,7 +142,7 @@
 
 # Items
 
-![sky_locator](https://github.com/user-attachments/assets/b0bdd494-db19-4b75-91f6-f64e8e123dc8) Orb of Light: Used to locate the High Court City, made with 2 Iron Ingots, 1 Gold Ingot, 1 Stormvier Ingot, and blazer powder.
+![sky_locator](https://github.com/user-attachments/assets/b0bdd494-db19-4b75-91f6-f64e8e123dc8) Orb of Light: Used to locate the High Court City, made with 2 Iron Ingots, 1 Gold Ingot, 1 Stormvier Ingot, and blaze powder.
 
 ![rope](https://github.com/user-attachments/assets/cc55697f-ce27-4e2a-9f90-5c693c9187ef) Farum Rope: Made with a piece of Leather and 2 pieces of String.
 
