@@ -39,11 +39,16 @@ The following is a page of upcoming and or previous updates to atleast Version 1
 
 As of now, updates for this mod will be very slow in its process as focus will be put onto other projects. Although there are some things I'd like to work on while doing that.
 
-* A: I'd like to do a structure overhaul of the Burning Flame Arena, make it more unique
-* B: Possibly add another new mob or a miniboss to the burning flame arena, along with a plethora of more items you can make from that dungeon.
-* C: Tidy up different areas of the mod to a more polished state
+But for now the next update will be focused on polish and minor bug fixing. Below are the goals I'm trying to hit for that update.
+* Revamp the Burning Flame Arena with a new mob, and a new mini-boss.
+* Add more items that can be made from the Burning Flame Arena.
+* Possibly add another item or two that can be made from the Rotten Hold.
+* Fixes on the Magma Stomp, and Damage Sources for Incendium Spirit.
+* Add particles to Glowberry Vines
+* Fix in how the Void Blossom Cave Generates, make it slightly taller.
+* Clear out the issues page on the Github.
 
-Following the release of the High Court City, I'd like to do ONLY two more dungeons and bosses for the mod before I consider it complete and will take on porting to future versions as it's main priority.
+*Add Compatibility with the Nether Backport mod for the Burning Flame Arena.
 
 
 
