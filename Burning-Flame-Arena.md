@@ -14,6 +14,22 @@
 
 **Attack Pattern:** When the spirit is in a melee mode, it can do one of two moves. One which is a basic swing, and the other being a spin attack that does severe damage to players. While the spirit is in ranged mode, it will use a magic staff to shoot Projectiles that explode upon impact.
 
+# (M) Bareant Spirit
+
+![2025-05-06_21 57 01](https://github.com/user-attachments/assets/bc55b1b8-3da8-4527-950f-17b3ace1f000)
+
+**Health:** 20
+
+**Attack Damage:** 16
+
+**Armor:** 10
+
+**Drops:** 0-1 Fire Charge, 0-1 Incendium Core
+
+**Behaviour:** These mobs prefer to stay a distance from targets, but will have an attack to get close to them.
+
+**Attack Pattern:** A basic and common mob of the Burning Flame Arena, these mobs will shoot projectiles or teleport dash to the destined target. If there projectiles hit nearby mobs from the same dungeon they will heal them instead.
+
 # (M) Incendium Spirit
 
 ![2025-03-10_23 40 02](https://github.com/user-attachments/assets/8bc3eabe-0489-45e1-9726-5bf247e3ab72)
