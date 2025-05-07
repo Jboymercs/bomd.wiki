@@ -105,7 +105,7 @@ Dungeon Location: Only in the Nether
 
 Dungeon Rarity: Rare
 
-Important Drops/Loot: Aberrant Mana, Flame Metal Scraps, Enflamed Meat
+Important Drops/Loot: Aberrant Mana, Flame Metal Scraps, Enflamed Meat, Incendium Cores, Volactile Pearls
 
 Has Locator Item Or can be used with a locate command: Yes.
 
@@ -123,7 +123,7 @@ Above is another picture of what the Boss Room looks like, the Pyre in the middl
 
 ![2025-04-26_12 52 08](https://github.com/user-attachments/assets/85a9649a-02d6-426a-94d5-6ea81fd6a5ae)
 
-To get the key for the boss you'll first have to locate this room in which you'll see a floating orb. If you get near it will tell you if it's not satisfied. To satisfy the orb you'll have to slay all dungeon mobs within a 35 block radius of the orb. Only then will it spawn the Volatile Spirit, in which after defeating it will you gain the key to the boss room.
+To get the key for the boss you'll first have to locate this room in which you'll see a floating orb. If you get near it will tell you if it's not satisfied. To satisfy the orb you'll have to slay all dungeon mobs within a 35 block radius of the orb. Only then will it spawn the [Volactile Spirit](https://github.com/Jboymercs/bomd/wiki/Burning-Flame-Arena#mb-volactile-spirit), in which after defeating it will you gain the key to the boss room.
 
 ## Night Lich's Tower
 
