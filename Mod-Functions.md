@@ -18,6 +18,8 @@ This page covers global or things attached to entities such as Boss Scaling.
 
 **Boss Not In Combat:** If a boss doesn't actively have a target and you are within its range, it will heal back health as punishment for leaving its area, until it eventually resets itself.
 
+**Boss Enragement System:** When a boss or mini-boss is below 15% Health, it will get a massive damage increase. Making spotting attacks and patterns more crucial to the player. (Configurable)
+
 # Global Events
 This part is mostly too include specific stuff tied to events.
 
