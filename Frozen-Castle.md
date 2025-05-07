@@ -124,7 +124,7 @@
 
 ![draugr_chestplate](https://github.com/user-attachments/assets/ac627230-d5f1-4e3e-a58e-8f44f8b69154) Frostborn Chestplate: Crafted with 7 Frostborn Ingots and a Wyrk Crystal. The full set bonus has a chance to give Strength upon being hit, the chance getting better the lower your health is. With 1 Heart remaining giving strength 100% chance.
 
-Frostborn Shield: Crafted like a regular shield but with a Frostborn Ingot in place of the Iron Ingot.
+Frostborn Shield: Crafted like a regular shield but with a Frostborn Ingot in place of the Iron Ingot. When Blocking and charging it 5 times. When sneaking after its charged you will do a dash forwards causing damage to any entities in your line.
 
 Frostborn Champion Axe: Crafted with 4 Frostborn Ingots, a Wyrk Crystal, and a stick. This Axe does 10 damage with a very slow attack speed time. The ability of this axe is that deals more damage the lower your health is to a max of 20 Damage. 5 of this damage will always penetrate all armor.
 
