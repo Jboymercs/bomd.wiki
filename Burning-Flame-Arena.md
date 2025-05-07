@@ -47,11 +47,29 @@
 
 **Attack Pattern:** Incendium Spirits are quite dangerous and chaotic. They will switch between two modes, One where they will do melee and AOE attacks and then the other where they will not be able to be damaged and dash around the player spawning AOE's. However there downfall is there speed, they are quite slow compared to the Aberrant Spirits. But in turn are quite deadly and have more health. They are not as common as Aberrant Spirits within the Burning Flame Dungeon.
 
+# (MB) Volactile Spirit
+
+![2025-04-22_22 21 20](https://github.com/user-attachments/assets/1b4d8fb9-e36f-4842-8f7a-9e6eb37f3e58)
+
+**Health:** 210
+
+**Attack Damage:** 22
+
+**Armor:** 16
+
+**Armor Toughness:** 4
+
+**Drops:** 3-5 Incendium Core, 1 Flame of Ambition, 1 Volactile Pearl
+
+**Behaviour:** This mini-boss will only spawn when the conditions of no nearby dungeon mobs are within a 35 block radius.
+
+**Attack Pattern:** A great introduction to preparing for the boss of the arena, this mini-boss is still deadly even being at this class. it has very fast melee attacks and several attacks that deal fire damage. This boss will turn back into an orb if it kills the player. As in all Boss rules apply to this mob.
+
 # (Boss) Knight of Burning Flame
 
 ![2024-09-20_22 05 35](https://github.com/user-attachments/assets/1ce8e32d-b5d7-42c1-8cb8-8f22a02b8163)
 
-**Health:** 350
+**Health:** 390
 
 **Attack Damage:** 24-36
 
