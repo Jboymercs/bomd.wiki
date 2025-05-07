@@ -73,7 +73,7 @@
 
 ![2025-03-06_22 53 12](https://github.com/user-attachments/assets/970137b5-9951-41b4-8821-fc3110ee3575)
 
-**Health:** 350
+**Health:** 440
 
 **Attack Damage:** 30
 
@@ -106,7 +106,7 @@
 
 ![2025-03-06_22 58 48](https://github.com/user-attachments/assets/c4f6cd2c-1a73-457f-8f1a-d12cc52242d2)
 
-**Health:** 325
+**Health:** 420
 
 **Attack Damage:** 30-48
 
