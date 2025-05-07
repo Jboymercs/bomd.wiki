@@ -93,13 +93,25 @@
 
 ![ambition_flame](https://github.com/user-attachments/assets/ae89df6d-dc76-4990-9d5e-8ef7f4f336ab) Flame of Ambition: This item is used to summon the Knight of Burning Flame. Can be found throughout the dungeon multiple times.
 
+![sealed_flame](https://github.com/user-attachments/assets/aa464ad6-77ea-47dd-babb-08908ea951c3) Sealed Flame Bottle: Crafted with an Incendium Core and a bottle. When Right clicked, you will unleash a flame wave before you.
+
+![volatile_orb](https://github.com/user-attachments/assets/c56768d4-ca2b-417d-ba49-6e2cad48b134) Volactile Pearl: Used to create more intricate items, a very rare item in itself.
+
 ![incendium_core](https://github.com/user-attachments/assets/ab52a016-315d-4c75-9e18-f123425ada3f) Incendium Core: Used in various Crafting Recipes and dropped from Incendium Spirits.
+
+![incendium_helmet](https://github.com/user-attachments/assets/249d3d59-9f82-477b-9911-93f210d5b1a0) Incendium Helmet: Crafted with 4 Incendium Cores, and 1 Aberrant Mana. This Helmet will boost sword ability damage. Full set bonus gives +4 Max Health.
+
+![incendium_leggings](https://github.com/user-attachments/assets/b65895ec-711d-4883-a26c-f60cf316ddb7) Incendium Leggings: Crafted with 5 Incendium Cores, 2 Aberrant Mana. These leggings will give speed after blocking with a shield. Full set bonus gives +4 Max Health.
 
 ![abberrant_eye](https://github.com/user-attachments/assets/70833e49-698d-49cf-a92a-3e19dd34a706) Aberrant Mana: Used in several of the Flame Metal's set crafting recipes and other recipes.
 
 ![flame_metal_scrap](https://github.com/user-attachments/assets/08664da4-2a7a-4a99-8fc2-fd953e5aa08c) Flame Metal Scrap: Used to make the armor, Enflamed Meat and the Inflamed Ancient Mana.
 
 ![enflamed_meat](https://github.com/user-attachments/assets/a49b200b-4f0a-4476-be57-6c943616a612) Enflamed Meat: Can be crafted via A Flame Metal Scrap and 8 Steak. Gives 10 hunger points and gives a Saturation level of 0.8. This item gives a minute of Fire Resistance upon eating.
+
+Ambitious Flame Blade: Crafted with 2 Incendium Cores, 2 Aberrant Mana, and a Volactile Pearl. When right clicking it will launch a blade forward passing through entities.
+
+Incendium Shield: Crafted with 4 Incendium Cores, 2 Aberrant Mana, and a Volactile Pearl. When blocking hits with the shield and sneaking, you will unleash fire projectiles upon foes.
 
 ![ambition_sword](https://github.com/user-attachments/assets/0cf25d5e-5806-4849-b53b-aa2590af339b) Greatsword of Ambition: Drops from the Knight of Burning Flame. This sword has a moderate slow attack speed that does 10 damage. When right clicking the sword will launch a AOE.
 
