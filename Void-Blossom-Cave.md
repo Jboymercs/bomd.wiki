@@ -1,6 +1,6 @@
 # (Boss) Void Blossom
 
-![2024-08-20_20 49 21](https://github.com/user-attachments/assets/8820e6f6-397b-43b4-831f-eef13111f95b)
+![2025-04-26_12 49 21](https://github.com/user-attachments/assets/ebfde879-fe3c-4574-8804-b3e28e36a6eb)
 
 **Health:** 350
 
