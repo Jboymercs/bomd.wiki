@@ -117,11 +117,13 @@ On the right hand side, the giant bigger structure is where the boss is found.
 
 ### Key and Boss Room
 
-![2025-03-10_23 51 37](https://github.com/user-attachments/assets/d653f468-28a7-4726-9627-97f7d4df5273)
+![2025-05-06_20 59 27](https://github.com/user-attachments/assets/c8fbea45-de95-42ed-a3f1-b1e5a4a2763f)
 
 Above is another picture of what the Boss Room looks like, the Pyre in the middle is where you'll insert the key gained from the dungeon to spawn the [Knight of Burning Flame](https://github.com/Jboymercs/bomd/wiki/Burning-Flame-Arena#boss-knight-of-burning-flame).
 
-There is a dedicated Key room to the dungoen, by interacting with the Gold and Red Netherbrick blocks, they'll unlock new pathways into diferent areas. However, the chances are is that you'll come across the key (Flame of Ambition) before you come across the key room as the key does have a chance to add extra spawns throughout the dungeons chests.
+![2025-04-26_12 52 08](https://github.com/user-attachments/assets/85a9649a-02d6-426a-94d5-6ea81fd6a5ae)
+
+To get the key for the boss you'll first have to locate this room in which you'll see a floating orb. If you get near it will tell you if it's not satisfied. To satisfy the orb you'll have to slay all dungeon mobs within a 35 block radius of the orb. Only then will it spawn the Volatile Spirit, in which after defeating it will you gain the key to the boss room.
 
 ## Night Lich's Tower
 
