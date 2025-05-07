@@ -86,7 +86,7 @@
 
 ![2025-01-19_22 41 34](https://github.com/user-attachments/assets/9869eb9c-84fb-4451-81ea-47e4ddb9c790)
 
-**Health:** 250
+**Health:** 270
 
 **Attack Damage:** 30
 
