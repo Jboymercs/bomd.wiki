@@ -57,7 +57,5 @@ The next update is slated to have this in it, but there is no guarantees.
 * several new mobs for the dungeon
 * Many new blocks to fit with the theme along with some puzzles and trap blocks.
 
-*Add Compatibility with the Nether Backport mod for the Burning Flame Arena.
-
 
 
