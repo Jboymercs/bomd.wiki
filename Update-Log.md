@@ -46,16 +46,16 @@ The following is a page of upcoming and or previous updates to atleast Version 1
 
 # Upcoming Updates
 
-As of now, updates for this mod will be very slow in its process as focus will be put onto other projects. Although there are some things I'd like to work on while doing that.
+The 1.7 update will continue some back end punishments and fixes to 1.6. But will mostly be focused on adding a new dungeon to the mod themed around the desert or hot biomes.
 
-But for now the next update will be focused on polish and minor bug fixing. Below are the goals I'm trying to hit for that update.
-* Revamp the Burning Flame Arena with a new mob, and a new mini-boss.
-* Add more items that can be made from the Burning Flame Arena.
+The next update is slated to have this in it, but there is no guarantees. 
 * Possibly add another item or two that can be made from the Rotten Hold.
-* Fixes on the Magma Stomp, and Damage Sources for Incendium Spirit.
-* Add particles to Glowberry Vines
-* Fix in how the Void Blossom Cave Generates, make it slightly taller.
 * Clear out the issues page on the Github.
+* New desert dungeon, the Forgotten Temple
+* A new boss for the dungeon
+* several crafting items and weapons with a focus on magic side
+* several new mobs for the dungeon
+* Many new blocks to fit with the theme along with some puzzles and trap blocks.
 
 *Add Compatibility with the Nether Backport mod for the Burning Flame Arena.
 
