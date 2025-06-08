@@ -35,6 +35,15 @@ The following is a page of upcoming and or previous updates to atleast Version 1
 * Changes some textures and adds a new mob to the Burning Flame Arena
 * Burning Flame Arena gets added to the locate command.
 
+**1.6 - Refine & Rekindle**
+
+* Revamps and adds to the following locations -> Burning Flame Arena, Void Blossom Cave
+* Added 4 new mobs, 2 of them for the Burning Flame Arena, and 2 of them for the Cult of Rah
+* Fixed many many bugs and added polish overall on the many parts of the mod
+* Added compatibility with Unseens Nether Backport for the Burning Flame Arena
+* Added compatibility with the Aether mods for the High Court City
+* Overhauled shields in the mod to now have abilities to them.
+
 # Upcoming Updates
 
 As of now, updates for this mod will be very slow in its process as focus will be put onto other projects. Although there are some things I'd like to work on while doing that.
