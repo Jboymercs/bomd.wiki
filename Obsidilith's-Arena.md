@@ -60,3 +60,12 @@
 * Attacks in both bosses can predict player positioning, so you'll have to get the timing down when to switch directions.
 * An Elytra may not be as useful for this fight, but placing some water buckets are a good idea on the edge of the arena just in case.
 
+# Items
+
+![soul_star](https://github.com/user-attachments/assets/5f6b7943-98cc-449c-b750-787fe63d9129) Soul Stars: Dropped by Undead Mobs after defeating the Knight of Burning Flame. These items can help guide you to the Lich's Tower and as well are used to summon it.
+
+
+<img width="16" height="16" alt="obsidian_locator" src="https://github.com/user-attachments/assets/5c102cc9-ed63-4a92-a4ba-f2b3f640c74e" />
+
+
+
