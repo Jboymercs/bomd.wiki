@@ -34,3 +34,24 @@
 
 **50% Attacks:** The boss will unlock a new attack, a teleport smash. Basically it will teleport in the air and do a smash causing an explosion.
 
+# (Boss) The Voidclysm
+
+![2025-08-23_14 48 13](https://github.com/user-attachments/assets/fb4743f4-a2f2-4da6-be50-1765b55296c0)
+
+
+**Health:** 300
+
+**Attack Damage:** 20
+
+**Armor:** 18
+
+**Armor Toughness:** 4
+
+**Drops:** 2 Obsidian Hearts, 1 Voidclysm Crystal
+
+**Behaviour:** The boss will play an intro animation upon entering the key into the key block. This boss has similar mechanics to the Void Blossom, however instead of flowers that the player must break at each quarter of health. The player must break obsidian runes, which will require at least an efficiency 3 diamond pickaxe if doing this fight alone. All [Boss System](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) rules apply.
+
+**Attack Pattern:** This boss mainly has a lot of area denial attacks via magic. Similar to attacks the Voidiant does but on a bigger and faster scale. It is best too first read what particles come from the boss and what color the middle glowing part changes too before moving or reacting.
+
+**50% Attacks:** The boss will unlock a new attack, a teleport smash. Basically it will teleport in the air and do a smash causing an explosion.
+
