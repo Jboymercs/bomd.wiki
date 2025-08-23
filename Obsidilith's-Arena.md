@@ -10,6 +10,6 @@
 
 **Drops:** 1 Voidiant Core
 
-**Behaviour:** When spawned in, theres a chance the Draugr will come equpped with a Frostborn Shield. These mobs count as Undead, but do NOT burn in daylight.
+**Behaviour:** When engaged too much in Melee or inactive they will turtle up being completely immune to damage. If turtled up during combat, the target must step away to get them out of defensive mode.
 
-**Attack Pattern:** Draugrs are very slow and have long wind up times, Draugr's will do simple melee attacks. The only mechanic is ones with Shields, Draugrs will be able to block all frontal attacks unless they are attacking. Very much like the Ancient Stormvier.
+**Attack Pattern:** This mob prefers striking from a range and staying at ranged. Either by shooting there laser beam or summoning magic waves upon there target. When engaging close they will do a stomp twice before going into turtle mode. Which then they will activate a different protocol of summoning fire magic around them until the target backs off. 
