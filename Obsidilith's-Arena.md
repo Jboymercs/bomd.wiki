@@ -1,7 +1,5 @@
 # (M) Voidiant
 
-<img width="1920" height="1009" alt="2025-08-23_14 29 12" src="https://github.com/user-attachments/assets/fdd029dd-e788-4854-85d1-bdc7e4e2d61d" />
-
 
 **Health:** 60
 
