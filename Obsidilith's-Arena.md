@@ -17,7 +17,7 @@
 # (Boss) Obsidilith
 
 ![2025-01-19_22 41 34](https://github.com/user-attachments/assets/9869eb9c-84fb-4451-81ea-47e4ddb9c790)
-![image] (https://github.com/user-attachments/assets/93daa822-f457-4801-aba9-0924fca58b9e)
+![image](https://github.com/user-attachments/assets/93daa822-f457-4801-aba9-0924fca58b9e)
 
 **Health:** 270
 
