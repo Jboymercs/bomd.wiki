@@ -62,9 +62,6 @@
 
 # Items
 
-![soul_star](https://github.com/user-attachments/assets/5f6b7943-98cc-449c-b750-787fe63d9129) Soul Stars: Dropped by Undead Mobs after defeating the Knight of Burning Flame. These items can help guide you to the Lich's Tower and as well are used to summon it.
-
-
 <img width="16" height="16" alt="obsidian_locator" src="https://github.com/user-attachments/assets/5c102cc9-ed63-4a92-a4ba-f2b3f640c74e" /> Call of the Void: Locator item used for finding the dungeon. Made with 4 Obsidian surrounding an Eye of Ender
 
 <img width="16" height="16" alt="voidiant_core" src="https://github.com/user-attachments/assets/ac413601-9643-41b8-81b3-d97a934f1d2f" /> Voidiant Core: Dropped from Voidiants, used for various recipes in items.
@@ -80,6 +77,8 @@ Voidiant Catalyst: A quick laser gun that deals more damage when the user is on 
 <img width="16" height="16" alt="voidiant_chestplate" src="https://github.com/user-attachments/assets/e618b072-2e0c-4354-89a7-d9d818bac7ca" /> Voidiant Chestplate: When sustaining enough damage the player will emit particles around them, after that and sneaking you will release a discharge of the energy stored causing damage to all entities within a 3 block radius. Made with a Roh Void Core, 2 Purpur Blocks, and 5 Voidiant Cores.
 
 <img width="16" height="16" alt="obsidian_helmet" src="https://github.com/user-attachments/assets/b58d4cb6-a15e-4015-b15d-94d8cf191a7b" /> Voidic Helmet: When sustained enough damage and sneaking. A fire wave of magic will appear around you in a 5-6 block radius. Made with an Obsidian Heart, 2 Voidiant Cores, and 2 Gold ingots.
+
+Obsidilith's Shield: When charged by blocking attacks and sneaking and blocking. The entity you are looking at will have blue magic wave summoned upon them. Made with 4 Obsidian, 2 Voidiant Cores, and an Obsidian Heart.
 
 Voidclysmic Staff: Right clicking shoots a void bolt, and sneaking and right clicking launches an AOE of void spikes. The damage of this weapons projectiles scales with the enchantment Sharpness, Bane of Athropods, and Smite. Base this weapon deals is 5.5 damage. Made with a Blaze Rod, 1 Obsidian, and a Voidclysm Crystal.
 
