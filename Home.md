@@ -125,6 +125,29 @@ Above is another picture of what the Boss Room looks like, the Pyre in the middl
 
 To get the key for the boss you'll first have to locate this room in which you'll see a floating orb. If you get near it will tell you if it's not satisfied. To satisfy the orb you'll have to slay all dungeon mobs within a 35 block radius of the orb. Only then will it spawn the [Volactile Spirit](https://github.com/Jboymercs/bomd/wiki/Burning-Flame-Arena#mb-volactile-spirit), in which after defeating it will you gain the key to the boss room.
 
+## Obsidilith's Arena (Unreleased)
+
+Difficulty: Hard
+
+Recommended Gear : Diamond (High Enchanted)
+
+Dungeon Location: Only in the End
+
+Dungeon Rarity: Rare
+
+Important Drops/Loot: Voidiant Core, Obsidian Heart, Voidclysm Crystal
+
+Has Locator Item Or can be used with a locate command: Yes.
+
+![image](https://github.com/user-attachments/assets/0ae0bf97-99e6-4d23-b29c-9029008c7fb8)
+
+(NOTE: This picture was taken using Better End Biome Mod, the biomes are not included in this mod!)
+
+Obsidilith's Arena is considered a side dungeon apart from the main progression but can equally be important in your conquest if you choose to head to one. The dungeon is smaller in scale compared to previous ones but the danger is ever present. With one of the main factors being environmental threats. Such as the void and the dungeon mobs residing there shoot lasers as one of their abilities.
+
+Finding the key is quite easy and will be in one of the side areas apart from the main arena, you'll wanna be looking for the Obsidian Eye to start the boss fight. It is then after reaching the top of the main part connecting it all together where you'll fight Obsidilith.
+
+
 ## Night Lich's Tower
 
 Difficulty: Very Hard
