@@ -145,7 +145,7 @@ Has Locator Item Or can be used with a locate command: Yes.
 
 Obsidilith's Arena is considered a side dungeon apart from the main progression but can equally be important in your conquest if you choose to head to one. The dungeon is smaller in scale compared to previous ones but the danger is ever present. With one of the main factors being environmental threats. Such as the void and the dungeon mobs residing there shoot lasers as one of their abilities.
 
-Finding the key is quite easy and will be in one of the side areas apart from the main arena, you'll wanna be looking for the Obsidian Eye to start the boss fight. It is then after reaching the top of the main part connecting it all together where you'll fight [text]().
+Finding the key is quite easy and will be in one of the side areas apart from the main arena, you'll wanna be looking for the Obsidian Eye to start the boss fight. It is then after reaching the top of the main part connecting it all together where you'll fight [Obsidilith](https://github.com/Jboymercs/bomd/wiki/Obsidilith's-Arena#boss-obsidilith).
 
 
 ## Night Lich's Tower
