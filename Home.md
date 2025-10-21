@@ -63,6 +63,34 @@ The Void Blossom Cave can be found from the surface via this small Stonebrick an
 
 Upon reaching closer to the arena the boss will spawn. You'll see it's boss bar appear on your HUD. From once you reach the arena it's pretty straight forward. But you might want to check the [Void Blossom's](https://github.com/Jboymercs/bomd/wiki/Void-Blossom-Cave#boss-void-blossom) Mechanics for more details on defeating this boss.
 
+## Gaelon Sanctuary (Unreleased)
+
+Difficulty: Moderate - Very Hard
+
+Recommended Gear : Diamond (Un-enchanted) - Flame Metal (Enchanted)
+
+Dungeon Location: Mountain or Hills biomes.
+
+Dungeon Rarity: Very Rare
+
+Important Drops/Loot: Galeon Ingots, Novik Plates, Unbridled Souls
+
+Has Locator Item Or can be used with a locate command: Yes.
+
+![2025-10-21_09 03 48](https://github.com/user-attachments/assets/c2fff717-9728-4281-9017-7d312d23691c)
+
+The Gaelon Sanctuary is one of the rarest dungeons in the mod, but an important one for those seeking very useful elements in there boss slaying journey. It also a unique dungeon compared to the rest, with the mobs there scaling there health and attack damage based upon how far you are in progression. So if you hit this dungeon late game, it will be on the same difficulty as if you we're mid game with the exception of the boss. To find this dungeon it is best using its locator item, you'll want to be looking for a black structure piercing the surface as the image above. Breaking the seal will reveal a staircase leading to the depths.
+
+![2025-10-21_09 04 29](https://github.com/user-attachments/assets/e6d95ca3-9952-4282-b858-92da9ba1a1ba)
+
+One of the most important parts of this dungeon is that it is a farmable location. You can harvest Gaelon Crystal Chunks and turn them into ingots. These ingots allow you to repair any armor or weapon within the mod. Making it a want too for when you have specific weapons or armor pieces you wish to save. As long as you don't mine the crystal blocks themselves, they'll continue to grow chunks. Both of these blocks are NOT affected by Silk Touch.
+
+![025-10-21_09 05 31](https://github.com/user-attachments/assets/65fb8704-2e13-4170-9986-103e177c8cc0)
+
+The boss for this dungeon as well is a special case, you cannot activate it via normal means with a key. You'll instead need to craft the Heart of the Apathyr which requires several components from other dungeons to make. As it is a later game boss and by default can only defeated solo unless the player makes the Golden Heart of the Apathyr.
+
+
+
 ## Frozen Castle
 
 Difficulty: Hard
