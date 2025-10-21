@@ -1,4 +1,4 @@
-# (M) Crused Revenant
+# (M) Cursed Revenant
 
 ![2025-10-21_17 11 19](https://github.com/user-attachments/assets/a4245c22-1425-4482-9f7a-76461ed6509e)
 
