@@ -30,8 +30,18 @@
 
 **Behaviour:** The boss will play an intro animation upon entering the heart into him. This bosses main gimmick is that it is a culmination of all bosses fought so far in the mod, combining various mechanics while adding a few twists on them. All [Boss System](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) rules apply.
 
-**Attack Pattern:** The Ancient Wyrk uses a lot of AOE attacks for it's close range attacks. While when getting far, the Ancient Wyrk will use a frost bullet barrage or several magic waves. One notable attack used throughout the entire fight is when the boss will get up on its two back legs and then roll in the direction of the player, shooting out small magic waves out of the side of it.
+**Addional Rules:** This boss when summoned with a regular Heart of the Apathyr can only be fought solo (in server environment this means no other players nearby). The boss will send a message if this rule is broken before shortly returning back into an idle state. However, this can be bypassed with a Golden Heart of the Apathyr where you can fight this boss with other players. But there is some changes in the fight, not only boss scaling is applied but as well as Cursed Revenants and Cursed Sentinels spawn throughout the first half of the fight. So it is best to pick your poison in how you want to approach the boss. 
 
-**75% Attacks:** The boss will unlock the teleport stomp attack where the boss will summon ghost versions of its feet around the player and upon dropping they will summon an AOE around them. The boss summons them twice per time it uses this action.
+![2025-10-22_03 09 40](https://github.com/user-attachments/assets/2a5d3b7e-a3e6-4e1a-b4fe-32ed7a81917e)
 
-**50% Attacks:** The boss will unlock a new melee attack, one that allows it to jump in the air and smash causing a pattern AOE to occur. The other attack is one that can incinerate a player if not cautious enough, the boss will charge up a laser and fire it for 3 seconds. Following closely behind the player if there running, it is best to not stop whatsoever during this attack.
+**Attack Pattern:** The Apathyr is a heavy melee hitter with moderate ranged attack power. With both increasing in skill as the player gets closer to defeating the boss. This boss is a test to previous bosses the player has encountered. Including player predicting moves, shockwave attacks and at a fast speed as well. In a future update this boss will unlock something big within the mod when defeated, so it is a test before moving on through phase 2 of the mod.
+
+![2025-10-22_03 10 42](https://github.com/user-attachments/assets/76f07bdd-c359-454f-aeb6-d97f48969a2f)
+
+**Phases of the Apathyr**
+
+**75% Health:** The Apathyr will become shielded like in the picture above. The only way to disable its shield is by mining for eyed pillar blocks as shown in the screenshot in the background.
+
+**50% Health:** During this phase the Apathyr will teleport to the middle where he will cast ranged attacks only. Additionally the player will have to fight 3 waves of mobs consisting of Cursed Revenants and Cursed Sentinels.
+
+**25% Health:** Like first phase, the eyed pillars will spawn, However, additional pillars near the top of the arena will be replaced with eyes that move around and point a lazer beam at the boss. You can shoot at these ones or some other ranged means to take them out.
