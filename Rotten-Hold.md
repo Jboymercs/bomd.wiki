@@ -65,6 +65,10 @@
 
 # Blocks
 
+![stormvier_block](https://github.com/user-attachments/assets/ed955cd4-06a7-4982-b653-d646bd7d8587) Block of Stormvier Metal: Made with 9 Stormvier Ingots.
+
+![dungeon_brick](https://github.com/user-attachments/assets/bd81ccb2-5676-4616-a0c9-9b8abccea288) Dungeon Stone Brick: Can be made from regular Stonebricks. Has walls, slabs, and stairs, and as well as a Mossy Variant.
+
 ![azalea_vine_bottom](https://github.com/user-attachments/assets/5131f785-af87-4d3b-8b21-e4ee3a2be816) Azaela Vines: Can be found all throughout the dungeon part of the rotten hold. Rightlicking ones with glow berries will give glow berries to the player. These vines can also be bone-mealed to make more Glow Berries.
 
 ![knight_stone](https://github.com/user-attachments/assets/9b254477-e493-4977-95ee-f620e4d5f7f7) Stormvier Decoration Block: Can be crafted via a Stormvier Shard and two Stonebrick Slabs underneath.
