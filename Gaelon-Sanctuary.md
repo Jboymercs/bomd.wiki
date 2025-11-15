@@ -93,3 +93,19 @@
 **50% Health:** During this phase the Apathyr will teleport to the middle where he will cast ranged attacks only. Additionally the player will have to fight 3 waves of mobs consisting of Cursed Revenants and Cursed Sentinels.
 
 **25% Health:** Like first phase, the eyed pillars will spawn, However, additional pillars near the top of the arena will be replaced with eyes that move around and point a lazer beam at the boss. You can shoot at these ones or some other ranged means to take them out.
+
+# Items
+
+![gaelon_locator](https://github.com/user-attachments/assets/87712c90-c213-4606-ae8e-aa66779a67f6) Mysterious Artifact: Used to the locate the Gaelon Sanctuary. Made with 3 Soul sand, 4 Golden nuggets, and 2 Gold Ingots.
+
+![novik_plate](https://github.com/user-attachments/assets/231eb77a-16df-43ec-81f5-6e49925a5238) Novik Plate: Mob drop used for various crafting recipes. Dropped by all mobs in the Gaelon Sanctuary.
+
+![sentinel_part](https://github.com/user-attachments/assets/ee3bba2b-806b-485e-8bf7-ca201da46cd5)Sentinel Remains: Mob drop used for various crafting recipes. Dropped by the Cursed Sentinel and Golem.
+
+![unbridled_soul](https://github.com/user-attachments/assets/49d3c529-c57e-42e8-b900-d651728ed6f7) Unbridled Soul: Boss drop used for various crafting recipes. Dropped by the Apathyr.
+
+![gaelon_shard](https://github.com/user-attachments/assets/a09c4215-1d84-474f-9e6d-d172b6364eb9) Gaelon Shard: Mined from Gaelon Crystals and Clusters. Used in various recipes to make armor from the dungeon and some blocks. But most importantly for the ingots.
+
+![gaelon_ingot](https://github.com/user-attachments/assets/15f07c02-6424-4e6f-8878-604414e28a8d) Gaelon Ingot: Can repair any weapon or armor from this mod. With a static cost of 5 experience levels. Also used to make other items related to the dungeon.
+
+
