@@ -62,4 +62,27 @@ Sentinel Remains -> Gold Ingot
 
 Incendium Core -> Magma Cream
 
- 
+# Gambling Trades
+
+![2025-11-15_02 48 53](https://github.com/user-attachments/assets/fa9ca42a-d351-422a-b875-4eee4d28c90a)
+
+ Gambling Trades is where RNG is heavily applied, think similar to Piglins except there is 3 seperate loot tables representing each tier of Trader Coins. Trader Coins can be gained through exchanges from the Trader or by defeating bosses, and going through dungeons in the mod. The three tiers are Copper, Silver, and Gold. With each tier rewarding varying loot. Below will be screenshots of the loot pool pulled for each respective tier of Coin you give.
+
+This is also where the possibility of getting a Trinket will happen. Trinkets are new items that help buff the player in various ways, however they will most likely always have a condition to them.
+
+Copper Tier
+
+![copper_tier](https://github.com/user-attachments/assets/dba7cd0c-e639-43f8-ae65-328d57a05055)
+
+Silver Tier
+
+![silver_tier](https://github.com/user-attachments/assets/44888d7c-98e9-4c12-bc42-df9838b6d739)
+
+Gold Tier
+
+![gold_tier](https://github.com/user-attachments/assets/fc21792c-1cbe-4178-ad65-f586801c257a)
+
+
+
+
+
