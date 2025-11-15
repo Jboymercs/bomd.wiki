@@ -65,3 +65,7 @@ Dark Metal Sickle: Crafted with a a Roh Void Core, 2 Dark Metal Plates, and a a 
 
 ![dark_locator](https://github.com/user-attachments/assets/7595b260-9aac-4b8e-9c25-4cb82db1ef63) Cult Of Roh Eye: Not Implemented, but will be used to find a structure in the future. Can be made with 8 Rah Void Mana and a redstone dust in the middle.
 
+# Blocks
+
+![crypt_block](https://github.com/user-attachments/assets/b33486e0-29d1-4b39-91dd-2d0b1c23d799) Block of Dark Metal: Made with 9 Dark Metal Plates.
+
