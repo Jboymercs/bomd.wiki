@@ -176,6 +176,8 @@ Lithic Clawed Glove: Shoots a fan of projectiles, when having another one in the
 
 # Blocks
 
+![litic_block](https://github.com/user-attachments/assets/edad5797-38dc-41b0-9dec-8ea5beda3d9b) Block of Lithic Metal: Made with 9 Lithic Ingots.
+
 ![lightning_lantern](https://github.com/user-attachments/assets/75ecd73c-a5b3-4aa5-a84a-9f29843b0d7f) Farum Lantern: A new lighting source found in the High Court City. Made with 3 Iron Nugges, 1 Divine Mana, and 1 Farum Bricks
 
 ![city_brick](https://github.com/user-attachments/assets/e9c7cb7e-700f-4da7-b854-f5e2ba026b52) Farum Bricks: A whole new building block set that has several variants, stairs, slabs, and walls. The main building block used in the High Court City.
