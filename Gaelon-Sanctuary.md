@@ -14,6 +14,22 @@
 
 **Attack Pattern:** Revenant's are very fast in there attack power and have a small array of different attacks. Allowing them to be versatile at mid ranged and close combat.
 
+# (M) Friendly Cursed Revenant
+
+![2025-11-15_01 37 43](https://github.com/user-attachments/assets/5fc97fd2-862e-4363-83ef-f5e7610a9393)
+
+**Health:** 25-55
+
+**Attack Damage:** 10-22
+
+**Armor:** 12-18
+
+**Drops:** None
+
+**Behaviour:** All rules apply from the regular Cursed Revenant, except the owner that summoned it cannot hurt it and vise versa. The neat thing about the scaling is that it'll get stronger as you do. Making for a nice side assistant when dungeon delving. Summoned via the A Call to Arms item.
+
+**Attack Pattern:** Same as the Cursed Revenant except with a slightly slower cooldown.
+
 # (M) Cursed Sentinel
 
 ![2025-11-15_01 33 04](https://github.com/user-attachments/assets/c93f4fbb-294b-4b8f-9054-b7c3ce9dcfb8)
@@ -29,6 +45,22 @@
 **Behaviour:** When spawned in, they will be completely idle and not move unless an enemy gets near, That being a player or Cult of Roh mob. Additionally all damage sources except pickaxes deal 25% of the weapons original damage when attacking them. These mobs do NOT count as undead. These mobs unlike others, scale there attack damage and armor to the player with the highest achievement in BOMDDA's progression. Hence the variable numbers on there stats, as they can be fought early - late game. 
 
 **Attack Pattern:** Sentinel's are slow, heavy hitting and very durable mobs. They prefer to use larger attacks compared to the Revenants and some cannon capability for ranged fire power.
+
+# (M) Cursed Golem
+
+![2025-11-15_01 35 23](https://github.com/user-attachments/assets/ac687462-4d40-41db-933c-b56fc3386e4f)
+
+**Health:** 65
+
+**Attack Damage:** 14
+
+**Armor:** 12
+
+**Drops:** 0-1 Novik Plate, 1-3 Sentinel Parts
+
+**Behaviour:** When spawned in, they will be completely idle and not move unless an enemy gets near, which in this case is any Mob or mob from this mod that is not a friendly creature to the player. However, if you punch or hurt the Golem it will attack back until you get out of its range. Additionally the Golem will stay within a 16 block radius of where it is spawned. Can be made with two Novik Blocks and a pumpkin ontop.
+
+**Attack Pattern:** Same as the Cursed Sentinel.
 
 # (Boss) The Apathyr
 
