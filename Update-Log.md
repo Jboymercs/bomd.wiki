@@ -46,16 +46,22 @@ The following is a page of upcoming and or previous updates to atleast Version 1
 
 # Upcoming Updates
 
-The 1.7 update will continue some back end punishments and fixes to 1.6. But will mostly be focused on adding a new dungeon to the mod themed around the desert or hot biomes.
+The 1.7 update will be a massive update focusing on adding many new systems, slightly overhauling some of the dungeons and adding many more foes and bosses to tackle. This will be the update that turns the mod from a small dungeon mod into a RPG like while still remaining non-intrusive.
 
-The next update is slated to have this in it, but there is no guarantees. 
-* Possibly add another item or two that can be made from the Rotten Hold.
-* Clear out the issues page on the Github.
-* New desert dungeon, the Forgotten Temple
-* A new boss for the dungeon
-* several crafting items and weapons with a focus on magic side
-* several new mobs for the dungeon
-* Many new blocks to fit with the theme along with some puzzles and trap blocks.
+The next update is slated to be the biggest update to date to the mod.
+* Several new blocks for metals and various dungeons for further enhancement.
+* New Items that can be crafted from Bosses or other dungeons.
+* 3 new dungeons, all including various items, mobs, and of course bosses.
+* Soul Altar - A block that will spawn after defeating a boss, allowing players to re-summon bosses. With slightly increased health and attack damage. As well as max uses to the boss being re-summoned.
+* Several particle updates to all bosses
+* Screen shake effect to help exagerate all bosses attacks and make the fights more immersive.
+* Several new Armors, weapons
+* Introduction to Trinkets, buffs with conditions attached to them or small abilities to change how the player approaches fights.
+* Re-Branding of the mod from (UnOfficial) Bosses of Mass Destruction to Unseen's Dungeon Additions.
+* Atmospheric blocks that will occasionally play sounds matching the themes to the dungeon
+* A new Trader Villager, capable of exchanging the mods loot and where Trinkets can be gathered by giving Trader Coins.
+* Trader Coins, found in every dungeon and dropped by every boss. Allows for gambling to gain trinkets or other items.
+* Experimental Boss Music (when the config option is enabled)
 
 
 
