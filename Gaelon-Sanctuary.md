@@ -108,4 +108,9 @@
 
 ![gaelon_ingot](https://github.com/user-attachments/assets/15f07c02-6424-4e6f-8878-604414e28a8d) Gaelon Ingot: Can repair any weapon or armor from this mod. With a static cost of 5 experience levels. Also used to make other items related to the dungeon.
 
+![apathyr_heart](https://github.com/user-attachments/assets/ebc42293-290c-4fe4-8f46-f763032ee4bb) Heart of the Apathyr: Used to activate the Apathyr boss, can only be defeated with no other players around else the boss will reset itself. Made with a Gaelon Ingot, a Wyrk Crystal, a Crystal Fruit, 2 Roh Void Mana, and 2 Aberrant Mana.
+
+![golden_apathyr_heart](https://github.com/user-attachments/assets/410f31fa-9eeb-4e42-b73e-569d0b2672e3) Golden heart of the Apathyr: Allows you to fight this boss with other players around. However, the boss will have some new mechanics to ensure difficulty scales. Made with a Heart of the Apathyr, a Incendium Core, a Roh Void Core, and 2 Golden Ingots.
+
+
 
