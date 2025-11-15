@@ -83,6 +83,22 @@ Gold Tier
 ![gold_tier](https://github.com/user-attachments/assets/fc21792c-1cbe-4178-ad65-f586801c257a)
 
 
+# Items
+
+![adventure_metal](https://github.com/user-attachments/assets/53341c6c-8868-45f7-9c32-df94533d05e7) Adventuric Ingot: Only gained from trading Stormvier Shards with the Mysterious Trader. Used to make a new armor set along as some tools as well.
+
+![magic_leather](https://github.com/user-attachments/assets/2e396ab4-e3c3-4650-90f6-2edfca91100c) Magic Imbued Leather: Only gained from trading Wyrk Shards with the Mysterious Trader. Used to make a new armor set along with some weapons as well.
+
+![copper_coin](https://github.com/user-attachments/assets/25b4fe83-50df-43f9-b5d5-16aad027b927) Copper Trader Coin: Found in all dungeons in the mod.
+
+![silver_coin](https://github.com/user-attachments/assets/e337b2f2-f86a-47bf-abbe-e7d48f033608) Silver Trader Coin: Found in some dungeons in the mod. Can be crafted from 4 Copper Trader Coins.
+
+![golden_coin](https://github.com/user-attachments/assets/c2e592c8-85d7-4a5e-9849-6d5ed2cee5e2) Golden Trader Coin: Found in a few dungeons in the mod. Can be crafted from 4 Silver Trader Coins.
+
+
+
+
+
 
 
 
