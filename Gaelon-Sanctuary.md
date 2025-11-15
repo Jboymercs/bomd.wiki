@@ -126,6 +126,16 @@ Sentinel Cannon: Right clicking will shoot a powerful Shard bullet similar to wh
 
 ![apathyr_helmet](https://github.com/user-attachments/assets/5b515142-81de-496e-9381-d324d8a52339) Apathyr's Helmet: When below half health, your weapons deal 2 extra damage. This helmet also works with the full set bonus for the Novik set. Made with a Unbridled Soul, 2 Novik Plates, and 2 Gaelon Shards.
 
+# Blocks
+
+![novik_block](https://github.com/user-attachments/assets/564d871f-a63f-413d-a6b8-0ca282dd7342) Block of Novik Metal: Made with 9 Novik Plates, can also be used with making 2 of them and a pumpkin to summon a Cursed Golem.
+
+![darkglow_stonebricks](https://github.com/user-attachments/assets/bb7fc878-3fdd-4599-955c-307afe3c9767) Darkglow Stonebricks: A new building block set that has several variations, slabs, stairs, and walls. Used in the Gaelon Sanctuary as the main building block set.
+
+![gaelon_crystal](https://github.com/user-attachments/assets/507da29d-2131-4e0e-aced-a2f821b7a7e2) Gaelon Crystal: A farmable block that will grow new Gaelon Clusters overtime. However upon being broken they will not drop the block, even with Silk Touch being applied.
+
+![gaelon_chunk](https://github.com/user-attachments/assets/bc652b48-deff-4d9b-84b5-5406629094c4) Gaelon Cluster: When mined with a pickaxe it will drop Gaelon Shards. Cannot be used with Silk Touch. Grows off of Gaelon Crystals slowly.
+
 
 
 
