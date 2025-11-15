@@ -87,7 +87,7 @@ One of the most important parts of this dungeon is that it is a farmable locatio
 
 ![025-10-21_09 05 31](https://github.com/user-attachments/assets/65fb8704-2e13-4170-9986-103e177c8cc0)
 
-The boss for this dungeon as well is a special case, you cannot activate it via normal means with a key. You'll instead need to craft the Heart of the Apathyr which requires several components from other dungeons to make. As it is a later game boss and by default can only defeated solo unless the player makes the Golden Heart of the Apathyr.
+The [Apathyr](https://github.com/Jboymercs/bomd/wiki/Gaelon-Sanctuary#boss-the-apathyr) is a special case boss, you cannot activate it via normal means with a key. You'll instead need to craft the Heart of the Apathyr which requires several components from other dungeons to make. As it is a later game boss and by default can only defeated solo unless the player makes the Golden Heart of the Apathyr.
 
 
 
