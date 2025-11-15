@@ -53,6 +53,10 @@ Upon defeating the Void Blossom, it's head will drop down and the loot will drop
 
 ![void_dagger](https://github.com/user-attachments/assets/12e7e0f5-c58b-455c-b21a-36082d2617b1) Void Dagger: A weapon that when right clicked, launches a fan of 5 Void Thorns dealing damage and Poison to any entities. This dagger is also very fast in attack speed and does 6 damage base.
 
+![flower_crown](https://github.com/user-attachments/assets/776e871a-510f-483a-ac73-706ece43d882) Void Blossom's Crown: After taking several hits, the last entity that hit you will have Void Thorns summoned upon them.
+
+
+
 # Blocks
 
 ![void_lily](https://github.com/user-attachments/assets/d9a414ce-17d3-4e3b-8e1d-6d3156cb5216) Void Lily: used to locate the Void Blossom's Cave, can be found in the Rotten Hold or crafted with Allium and a Pink Dye.
