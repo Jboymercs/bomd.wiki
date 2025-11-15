@@ -41,7 +41,7 @@ Above is a picture of what the key room looks like, it'll just be found at the e
 
 The Boss room, picture above is where the key will be used. The boss being the [Fallen Stormvier](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#boss-fallen-stormvier), a more elite version of the Stormvier and has some magical abilities in it's second phase. The reward for slaying this boss is 2-4 Stormvier Ingots, 1-2 Diamonds, and the Stormvier Rapier. See [Rotten Hold Items](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#items) for more information.
 
-## Mysterious Trader Post (Unreleased)
+## Mysterious Trader Post (Not Released, coming to 1.7)
 
 Dungeon Location: Any biome that is not a Mountain or Ocean biome.
 
@@ -53,7 +53,7 @@ Has Locator Item Or can be used with a locate command: No.
 
 ![2025-11-15_03 32 13](https://github.com/user-attachments/assets/b7c07e4c-d3e4-43d7-89a5-fa3016c6efa2)
 
-The Mysterious Trader Post is a rare structure that has different variations depending on what biome its located in. The Mysterious Trader is where many things can be unlocked such as new armor sets and more importantly trinkets. This is also where Trader Coins will come into play.
+The Mysterious Trader Post is a rare structure that has different variations depending on what biome its located in. The [Mysterious Trader](https://github.com/Jboymercs/bomd/wiki/Mysterious-Trader-Post#trader-mysterious-trader) is where many things can be unlocked such as new armor sets and more importantly trinkets. This is also where Trader Coins will come into play.
 
 ## Void Blossom Cave
 
@@ -77,7 +77,7 @@ The Void Blossom Cave can be found from the surface via this small Stonebrick an
 
 Upon reaching closer to the arena the boss will spawn. You'll see it's boss bar appear on your HUD. From once you reach the arena it's pretty straight forward. But you might want to check the [Void Blossom's](https://github.com/Jboymercs/bomd/wiki/Void-Blossom-Cave#boss-void-blossom) Mechanics for more details on defeating this boss.
 
-## Gaelon Sanctuary (Unreleased)
+## Gaelon Sanctuary (Not Released, coming to 1.7)
 
 Difficulty: Moderate - Very Hard
 
@@ -167,7 +167,7 @@ Above is another picture of what the Boss Room looks like, the Pyre in the middl
 
 To get the key for the boss you'll first have to locate this room in which you'll see a floating orb. If you get near it will tell you if it's not satisfied. To satisfy the orb you'll have to slay all dungeon mobs within a 35 block radius of the orb. Only then will it spawn the [Volactile Spirit](https://github.com/Jboymercs/bomd/wiki/Burning-Flame-Arena#mb-volactile-spirit), in which after defeating it will you gain the key to the boss room.
 
-## Obsidilith's Arena (Unreleased)
+## Obsidilith's Arena (Not Released, coming to 1.7)
 
 Difficulty: Hard
 
