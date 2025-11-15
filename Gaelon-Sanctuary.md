@@ -112,5 +112,22 @@
 
 ![golden_apathyr_heart](https://github.com/user-attachments/assets/410f31fa-9eeb-4e42-b73e-569d0b2672e3) Golden heart of the Apathyr: Allows you to fight this boss with other players around. However, the boss will have some new mechanics to ensure difficulty scales. Made with a Heart of the Apathyr, a Incendium Core, a Roh Void Core, and 2 Golden Ingots.
 
+![sealed_spear_wave](https://github.com/user-attachments/assets/233ca7e0-1f3f-4a6e-9867-0035a8c9fd53) Sealed Spear Bottle: Right clicking will summon a massive Spear wave around the player. Made with a bottle and Sentinel Remains.
+
+![novik_sword](https://github.com/user-attachments/assets/7ada531e-7604-4c99-be7c-d736c51779c7) Novik Sword: Deals 7.5 attack damage. When Right clicking the player will be set in a focused state for 8 seconds. With each successful hit healing half a heart for the player. Made with 2 Gaelon Ingots and a Novik Plate.
+
+![novik_chestplate](https://github.com/user-attachments/assets/72d307df-b3a2-4a8f-824a-295e6a422137) Novik Armor: Full set ability allows you to deal 20% more damage to Undead mobs. With the helmet specifically having an ability of 10% chance when attacking you will apply Slowness to the entity. Armor made with a combination of Novik Plates, Gaelon Ingots, and Gaelon Shards.
+
+The Midnight Reign: Right clicking will launch a spike wave at the entity you are looking at (to a max of 16 blocks away). Shift + Right clicking will summon projectile waves in a fan like manner, capable of hitting entities multiple times. Additionally ability damage increases while its dark. Made with an Unbridled Soul, 2 Novik Plates, 2 Gaelon Ingots, and a Stick.
+
+Sentinel Cannon: Right clicking will shoot a powerful Shard bullet similar to what the Sentinels and Golems do. Uses Gaelon Shards as ammunition. Made with a Unbridled Soul, 2 Novik Plates, and 3 Sentinel Parts.
+
+![call_to_arms](https://github.com/user-attachments/assets/deb0f603-1c85-435b-916f-766220e08b4c) A Call to Arms: Right clicking will summon a Friendly Cursed Sentinel to aid you. Health and Attack damage scaling with what bosses you've defeated. Made with a Unbridled Soul, a Novik Sword, 2 Roh Void Mana, and a Roh Void Core.
+
+![apathyr_helmet](https://github.com/user-attachments/assets/5b515142-81de-496e-9381-d324d8a52339) Apathyr's Helmet: When below half health, your weapons deal 2 extra damage. This helmet also works with the full set bonus for the Novik set. Made with a Unbridled Soul, 2 Novik Plates, and 2 Gaelon Shards.
+
+
+
+
 
 
