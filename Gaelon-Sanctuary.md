@@ -14,6 +14,22 @@
 
 **Attack Pattern:** Revenant's are very fast in there attack power and have a small array of different attacks. Allowing them to be versatile at mid ranged and close combat.
 
+# (M) Cursed Sentinel
+
+![2025-11-15_01 33 04](https://github.com/user-attachments/assets/c93f4fbb-294b-4b8f-9054-b7c3ce9dcfb8)
+
+**Health:** 75-105
+
+**Attack Damage:** 14-26
+
+**Armor:** 12-18
+
+**Drops:** 0-1 Novik Plate, 1-3 Sentinel Parts
+
+**Behaviour:** When spawned in, they will be completely idle and not move unless an enemy gets near, That being a player or Cult of Roh mob. Additionally all damage sources except pickaxes deal 25% of the weapons original damage when attacking them. These mobs do NOT count as undead. These mobs unlike others, scale there attack damage and armor to the player with the highest achievement in BOMDDA's progression. Hence the variable numbers on there stats, as they can be fought early - late game. 
+
+**Attack Pattern:** Sentinel's are slow, heavy hitting and very durable mobs. They prefer to use larger attacks compared to the Revenants and some cannon capability for ranged fire power.
+
 # (Boss) The Apathyr
 
 ![2025-10-21_17 13 15](https://github.com/user-attachments/assets/e28d1b95-b9bc-42a5-9418-347e567234db)
