@@ -138,6 +138,8 @@ Frostborn Champion Axe: Crafted with 4 Frostborn Ingots, a Wyrk Crystal, and a s
 
 # Blocks
 
+![frostborn_block](https://github.com/user-attachments/assets/a40bec74-d91c-4656-a212-91de9ed77ab1) Block of Frostborn Metal: Made with 9 Frostborn Ingots.
+
 ![cold_rough](https://github.com/user-attachments/assets/e96d14a4-c8a1-45b3-a6e2-eef8dbbd29d1) Chilled Petrogloom: This is a full block set with Smooth, Cobbled and Bricks, all with there variants and decoration blocks. They can currently not be crafted and only obtained through the Frozen Castle.
 
 ![snow_cold_brick](https://github.com/user-attachments/assets/5678f2ea-8359-4852-89fc-a3530836f02f) Snowy Chilled Petrogloom: This block when placed with Ice above it, will generate Icicles beneath it. This block currently cannot be crafted and only obtained through the Frozen Castle.
