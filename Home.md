@@ -41,6 +41,20 @@ Above is a picture of what the key room looks like, it'll just be found at the e
 
 The Boss room, picture above is where the key will be used. The boss being the [Fallen Stormvier](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#boss-fallen-stormvier), a more elite version of the Stormvier and has some magical abilities in it's second phase. The reward for slaying this boss is 2-4 Stormvier Ingots, 1-2 Diamonds, and the Stormvier Rapier. See [Rotten Hold Items](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#items) for more information.
 
+## Mysterious Trader Post
+
+Dungeon Location: Any biome that is not a Mountain or Ocean biome.
+
+Dungeon Rarity: Rare.
+
+Important Drops/Loot: Trinkets, Adventure Ingots, Magic Imbued Leather, Mysterious Artifact, Desolate Trinket
+
+Has Locator Item Or can be used with a locate command: No.
+
+![2025-11-15_03 32 13](https://github.com/user-attachments/assets/b7c07e4c-d3e4-43d7-89a5-fa3016c6efa2)
+
+The Mysterious Trader Post is a rare structure that has different variations depending on what biome its located in. The Mysterious Trader is where many things can be unlocked such as new armor sets and more importantly trinkets. This is also where Trader Coins will come into play.
+
 ## Void Blossom Cave
 
 Difficulty: Moderate
