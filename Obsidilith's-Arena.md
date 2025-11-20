@@ -42,7 +42,7 @@ NOTE: This content is unreleased!
 ![2025-08-23_14 48 13](https://github.com/user-attachments/assets/fb4743f4-a2f2-4da6-be50-1765b55296c0)
 
 
-**Health:**400
+**Health:** 400
 
 **Attack Damage:** 24-30
 
