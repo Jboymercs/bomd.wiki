@@ -41,7 +41,7 @@ Above is a picture of what the key room looks like, it'll just be found at the e
 
 The Boss room, picture above is where the key will be used. The boss being the [Fallen Stormvier](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#boss-fallen-stormvier), a more elite version of the Stormvier and has some magical abilities in it's second phase. The reward for slaying this boss is 2-4 Stormvier Ingots, 1-2 Diamonds, and the Stormvier Rapier. See [Rotten Hold Items](https://github.com/Jboymercs/bomd/wiki/Rotten-Hold-Entities-Blocks-Items#items) for more information.
 
-## Mysterious Trader Post (Not Released, coming to 1.7)
+## Mysterious Trader Post
 
 Dungeon Location: Any biome that is not a Mountain or Ocean biome.
 
@@ -77,7 +77,7 @@ The Void Blossom Cave can be found from the surface via this small Stonebrick an
 
 Upon reaching closer to the arena the boss will spawn. You'll see it's boss bar appear on your HUD. From once you reach the arena it's pretty straight forward. But you might want to check the [Void Blossom's](https://github.com/Jboymercs/bomd/wiki/Void-Blossom-Cave#boss-void-blossom) Mechanics for more details on defeating this boss.
 
-## Gaelon Sanctuary (Not Released, coming to 1.7)
+## Gaelon Sanctuary
 
 Difficulty: Moderate - Very Hard
 
@@ -102,8 +102,6 @@ One of the most important parts of this dungeon is that it is a farmable locatio
 ![025-10-21_09 05 31](https://github.com/user-attachments/assets/65fb8704-2e13-4170-9986-103e177c8cc0)
 
 The [Apathyr](https://github.com/Jboymercs/bomd/wiki/Gaelon-Sanctuary#boss-the-apathyr) is a special case boss, you cannot activate it via normal means with a key. You'll instead need to craft the Heart of the Apathyr which requires several components from other dungeons to make. As it is a later game boss and by default can only defeated solo unless the player makes the Golden Heart of the Apathyr.
-
-
 
 ## Frozen Castle
 
@@ -137,11 +135,49 @@ Above is where you'll find the key, specifically in the chest at one end of the 
 
 The boss room will be one of the biggest and more open rooms in the entire dungeon, holding the key block in the center of it. Here is where you'll fight the [Ancient Wyrk](https://github.com/Jboymercs/bomd/wiki/Frozen-Castle#boss-ancient-wyrk) for it's various drop items.
 
-## Burning Flame Arena
+## Forgotten Temple
 
 Difficulty: Hard
 
 Recommended Gear : Diamond (High Enchanted)
+
+Dungeon Location: Only Desert or Hot Biomes
+
+Dungeon Rarity: Very Rare
+
+Important Drops/Loot: Aegyptia Metal Ingots, Idol of the Gladiator, Ancient Bones, Ancient Crystalized Mana
+
+Has Locator Item Or can be used with a locate command: Yes.
+
+![2026-02-09_09 25 09](https://github.com/user-attachments/assets/861fa7b9-4cbf-40b9-9669-fc8b3ff52e60)
+
+The Forgotten Temple is an optional dungeon (to reaching the endgame) of the mod, but is recommended to those wanting to expand there options and or armory. It is easily found on the surface of the Desert with a small town like temple. The top will hold some of the new mobs as well as some loot to be gathered. This is kind of a pre-test for the player if they are geared enough to enter.
+
+![2026-02-09_09 25 27](https://github.com/user-attachments/assets/31552207-cafe-4af5-a831-17a80795a967)
+
+### Puzzle Room & Crypt.
+
+The first layer dropping into the dungeon, the player will have to solve a massive puzzle that has several different variations. By using the Lens you can rotate them and angle the projectile to the pot marked with red dots. As hitting the projectile at the pot, will cause nearby blocks with red dots on them to explode. Clearing the way into the Crypt layer.
+
+![2026-02-09_09 25 39](https://github.com/user-attachments/assets/b157ffbd-0043-4ed9-aad0-45f1e62671bb)
+
+The next layer will be the crypt, a very windy and confusing part of the dungeon. Holding smaller puzzles to progress to new areas. Aegyptian Recurians and the chance to run into the mini-boss of the dungeon. Here is where using torches to tell where you've been is key.
+
+### Key & Boss Room
+
+![2026-02-09_09 25 55](https://github.com/user-attachments/assets/c3a7a85c-6176-40b5-853f-ac487751d2c6)
+
+Locating the key room will look like the above picture. Another puzzle will be locking the player from getting the key for the boss room. Once clearing the key, you'll want to locate the boss room.
+
+![2026-02-09_09 26 10](https://github.com/user-attachments/assets/5eea1a58-e35f-4c3e-9cd8-de0c1be74350)
+
+The boss room will be a larger more expanded room, where a skull will be in the middle of it. This skull is where you'll place the key and take on the Aegyptian Royalty. A duo boss fight with it's own mechanics attached to it.
+
+## Burning Flame Arena
+
+Difficulty: Very Hard
+
+Recommended Gear : Diamond + Mod's Gear (High Enchanted)
 
 Dungeon Location: Only in the Nether
 
@@ -167,7 +203,7 @@ Above is another picture of what the Boss Room looks like, the Pyre in the middl
 
 To get the key for the boss you'll first have to locate this room in which you'll see a floating orb. If you get near it will tell you if it's not satisfied. To satisfy the orb you'll have to slay all dungeon mobs within a 35 block radius of the orb. Only then will it spawn the [Volactile Spirit](https://github.com/Jboymercs/bomd/wiki/Burning-Flame-Arena#mb-volactile-spirit), in which after defeating it will you gain the key to the boss room.
 
-## Obsidilith's Arena (Not Released, coming to 1.7)
+## Obsidilith's Arena
 
 Difficulty: Hard
 
