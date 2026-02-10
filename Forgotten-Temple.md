@@ -42,7 +42,25 @@
 
 **Drops:** Idol of the Gladiator, 2-5 Aegyptian Bones, 5-8 Aegyptian Metal Shards
 
-**Behaviour:** This mob will stay still until the target gets very close too it. It will then activate and start attacking nearby targets.
+**Behaviour:** This mob will stay still until the target gets very close too it. It will then activate and start attacking nearby targets. All [Boss System](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) rules apply.
 
 **Attack Pattern(s):** The Everator is an aggressive mini-boss mob that specializes in ranged and melee attacks. With each melee attack tearing apart the terrain and having different combos. When reaching below half health, the Everator can cast a spell that will self buff itself. Giving itself Strength and physical attacks now causing fire damage towards the target. Additional combos are unlocked when at this state.
+
+# (Boss) Aegyptian Royalty
+
+![2026-02-10_03 10 23](https://github.com/user-attachments/assets/b32b050c-e30b-4e35-9fb4-7b57da591e22)
+
+**Health:** 310
+
+**Attack Damage:** 18-30
+
+**Armor:** 16
+
+**Armor Toughness:** 6-10
+
+**Drops:** See Phase two for both.
+
+**Behaviour:** Upon placing the key in, both bosses will be summoned. Each playing a short introduction animation. All [Boss System](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) rules apply.
+
+**Attack Pattern:** The Ancient Wyrk uses a lot of AOE attacks for it's close range attacks. While when getting far, the Ancient Wyrk will use a frost bullet barrage or several magic waves. One notable attack used throughout the entire fight is when the boss will get up on its two back legs and then roll in the direction of the player, shooting out small magic waves out of the side of it.
 
