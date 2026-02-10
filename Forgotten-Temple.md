@@ -78,7 +78,7 @@ When getting either of the bosses down to 0 health, they will enter a shielded s
 
 Upon choosing the Warlord as the one to be slain. The Colossus will then do a transition animation, and its eyes will glow as well as its horns. The Colossus will be casting a wider variety of spells and have a teleport ability. Additionally AOE attacks become more frequent and larger, making spacing and dodging more timed.
 
-#Phase Two Warlord
+# Phase Two Warlord
 
 ![2026-02-10_03 11 51](https://github.com/user-attachments/assets/7f843e44-70ee-423a-9f3a-f1827833a276)
 
