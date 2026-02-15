@@ -21,9 +21,9 @@ NOTE: This content is unreleased!
 
 ![image](https://github.com/user-attachments/assets/93daa822-f457-4801-aba9-0924fca58b9e)
 
-**Health:** 300
+**Health:** 350
 
-**Attack Damage:** 20
+**Attack Damage:** 26
 
 **Armor:** 18
 
@@ -42,9 +42,9 @@ NOTE: This content is unreleased!
 ![2025-08-23_14 48 13](https://github.com/user-attachments/assets/fb4743f4-a2f2-4da6-be50-1765b55296c0)
 
 
-**Health:** 400
+**Health:** 415
 
-**Attack Damage:** 24-30
+**Attack Damage:** 27-33
 
 **Armor:** 12
 
