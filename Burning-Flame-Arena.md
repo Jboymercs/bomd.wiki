@@ -69,9 +69,9 @@
 
 ![2024-09-20_22 05 35](https://github.com/user-attachments/assets/1ce8e32d-b5d7-42c1-8cb8-8f22a02b8163)
 
-**Health:** 390
+**Health:** 420
 
-**Attack Damage:** 24-36
+**Attack Damage:** 27-39
 
 **Armor:** 16
 
