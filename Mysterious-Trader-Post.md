@@ -76,11 +76,13 @@ Copper Tier
 
 Silver Tier
 
-![silver_tier](https://github.com/user-attachments/assets/44888d7c-98e9-4c12-bc42-df9838b6d739)
+![silver_tier](https://github.com/user-attachments/assets/3cbfdca2-1af2-40de-8b95-78783da43fba)
+
 
 Gold Tier
 
-![gold_tier](https://github.com/user-attachments/assets/fc21792c-1cbe-4178-ad65-f586801c257a)
+![golden_tier](https://github.com/user-attachments/assets/da09852f-278e-41a3-98e3-5ace7ace6ec6)
+
 
 
 # Items
