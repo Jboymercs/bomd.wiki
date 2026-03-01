@@ -15,7 +15,7 @@ Dungeon Rarity: Semi-Common
 
 Important Drops/Loot: Stormvier Ingots, Stormvier Rapier
 
-Has Locator Item Or can be used with a locate command: No.
+Has Locator Item Or can be used with a locate command: Yes.
 
 ![2024-11-01_16 18 44](https://github.com/user-attachments/assets/987ae963-e492-485e-b24b-d0653ce09eb5)
 
@@ -49,7 +49,7 @@ Dungeon Rarity: Rare.
 
 Important Drops/Loot: Trinkets, Adventure Ingots, Magic Imbued Leather, Mysterious Artifact, Desolate Trinket
 
-Has Locator Item Or can be used with a locate command: No.
+Has Locator Item Or can be used with a locate command: Locate command only.
 
 ![2025-11-15_03 32 13](https://github.com/user-attachments/assets/b7c07e4c-d3e4-43d7-89a5-fa3016c6efa2)
 
