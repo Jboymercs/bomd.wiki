@@ -60,7 +60,7 @@
 
 ![knight_key](https://github.com/user-attachments/assets/1723eccd-e7f5-48c3-9448-1aef07cfe009) Rotten Hold Key: The key used for the Bosses Key Block.
 
-![knight_rapier](https://github.com/user-attachments/assets/35696eb5-7858-4e59-8e3c-c7416c9cb815) Stormvier Rapier: Slightly faster than a iron sword and has more durability. Along with a damage stat of 6.5. This makes a nice middle to diamond stage weapon. This weapon cannot be repaired nor can it be crafted.
+![knight_rapier](https://github.com/user-attachments/assets/35696eb5-7858-4e59-8e3c-c7416c9cb815) Stormvier Rapier: Slightly faster than a iron sword and has more durability. Along with a damage stat of 6.5. This makes a nice middle to diamond stage weapon. Also has an ability to parry, negating all damage taken if timed correctly. With a slight chance of Haste being given if the parried is successful.
 
 
 # Blocks
