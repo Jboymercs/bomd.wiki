@@ -28,10 +28,26 @@ This part is mostly too include specific stuff tied to events.
 # Commands & Resources
 
 You can use the locate command to help find some of the structures faster. It'll be with
-/locateBOMD. All the structures that can be located and there command name are listed below.
+/locateDA. All the structures that can be located and there command name are listed below.
 
-Void Blossom Cave : /locateBOMD BlossomCave
+Void Blossom Cave : /locateDA BlossomCave
 
-Frozen Castle : /locateBOMD FrozenCastle
+Burning Flame Arena : /locateDA BurningFlameArena
 
-Night Lich's Tower : /locateBOMD NightLichTower
+Forgotten Temple : /locateDA ForgottenTemple
+
+Frozen Castle : /locateDA FrozenCastle
+
+Gaelon Sanctuary : /locateDA GaelonSanctuary
+
+High Court City : /locateDA HighCourtCity
+
+Night Lich's Tower : /locateDA NightLichTower
+
+Obsidilith's Arena : /locateDA ObsidilithArena
+
+Any Outpost : /locateDA Outpost
+
+Rotten Hold : /locateDA RottenHold
+
+Mysterious Trader Outpost : /locateDA TraderPost
