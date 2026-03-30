@@ -99,6 +99,9 @@
 
 <img width="16" height="16" alt="voidiant_core" src="https://github.com/user-attachments/assets/ac413601-9643-41b8-81b3-d97a934f1d2f" /> Voidiant Core: Dropped from Voidiants, used for various recipes in items.
 
+<img width="16" height="16" alt="ender_crystal" src="https://github.com/user-attachments/assets/fdeec7ee-6456-4c20-9236-f067fe459c45" /> Crystalized Purpur: Dropped from Enderphrites or Enderphriton, used in various recipes related to the end.
+
+
 <img width="16" height="16" alt="obsidian_eye" src="https://github.com/user-attachments/assets/e8ac645b-ac25-48e1-9266-9041d70e2124" /> Obsidian Eye: The key used to start the boss fight.
 
 <img width="16" height="16" alt="obsidian_heart" src="https://github.com/user-attachments/assets/c2717ca8-7d0f-4df8-ac8e-4a0a6b144c00" /> Obsidian Heart: One of the boss drops from either Obsidilith or Voidclysm.
