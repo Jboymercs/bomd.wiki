@@ -130,7 +130,7 @@ Voidclysmic Hammer: Right Click shoots 3 void bolts, and sneaking and right clic
 
 # Blocks
 
-<img width="16" height="16" alt="gem_end_stone" src="https://github.com/user-attachments/assets/a3db656e-38da-4764-b867-bf3aceb3c170" /> Jeweled Endbircks: A new block set made from 4 Purpur blocks.
+<img width="16" height="16" alt="gem_end_stone" src="https://github.com/user-attachments/assets/a3db656e-38da-4764-b867-bf3aceb3c170" /> Jeweled End Bricks: A new block set made from 4 Purpur blocks.
 
 
 
