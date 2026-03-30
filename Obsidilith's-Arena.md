@@ -128,6 +128,10 @@ Voidclysmic Staff: Right clicking shoots a void bolt, and sneaking and right cli
 
 Voidclysmic Hammer: Right Click shoots 3 void bolts, and sneaking and right clicking summons a mini black hole. This weapon also has a sweep attack dealing reduced damage to entities within a 3 block radius as well as half of the main damage pierces through armor. Base damage of this weapon is 9. Made with a Blaze Rod, a Voidiant Core, a Incendium Core, an Obsidian Heart, and a Voidclysm Crystal.
 
+# Blocks
+
+<img width="16" height="16" alt="gem_end_stone" src="https://github.com/user-attachments/assets/a3db656e-38da-4764-b867-bf3aceb3c170" /> Jeweled Endbircks: A new block set made from 4 Purpur blocks.
+
 
 
 
