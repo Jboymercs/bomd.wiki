@@ -1,5 +1,3 @@
-NOTE: This content is unreleased!
-
 
 # (M) Voidiant
 
@@ -16,6 +14,22 @@ NOTE: This content is unreleased!
 **Behaviour:** When engaged too much in Melee or inactive they will turtle up being completely immune to damage. If turtled up during combat, the target must step away to get them out of defensive mode.
 
 **Attack Pattern:** This mob prefers striking from a range and staying at ranged. Either by shooting there laser beam or summoning magic waves upon there target. When engaging close they will do a stomp twice before going into turtle mode. Which then they will activate a different protocol of summoning fire magic around them until the target backs off. 
+
+# (M) Enderphriton
+
+![enderphrites_wiki](https://github.com/user-attachments/assets/02c6a7f4-24f9-41a4-b6ce-eee47f1cb102)
+
+**Health:** 95
+
+**Attack Damage:** 26
+
+**Armor:** 14
+
+**Drops:** 2-4 Crystalized Purpur, 1-2 Ender Pearls
+
+**Behaviour:** Can occasionally teleport away from the player when hitting them, completely ignoring the damage caused. This mob also has a chance to teleport behind the player.
+
+**Attack Pattern:** A beefed up endermen with a large sword. Encountering either of the armored up beasts is surely a fight worth taking seriously. This one swipes with its sword and casts spells with it as well. Being able to cast projectile attacks or ground attacks on top of being a good melee fighter.
 
 # (Boss) Obsidilith
 
