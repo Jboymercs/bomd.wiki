@@ -52,9 +52,24 @@ The following is a page of upcoming and or previous updates to atleast Version 1
 * Adds trinkets and the Mysterious Trader, help enforce more RPG like ideals.
 * Considered biggest update of the mod ever done.
 
+**1.7.2 - Rarity in the End**
+
+* Added outposts idea, only adds outposts for the End.
+* Adds more trinkets, with a good amount being spells the player can cast.
+* Adds Enderphrites, new end mobs that can be encountered in the End's dungeons.
+* Adds a new armor set.
+* Balance, polish, and bug fixes from 1.7's release.
+* Better compatibility with Baubles and its forks.
+
 # Upcoming Updates
 
-1.7 Just released as of writing this, I will be taking a bit of a break to focus on other projects. But to spare some ideas, I'd like to do a small content update before the next major release one. It'll finish the Cult's ideals and add there dungeon in finally. As well as further polishing and possible bugs from 1.7. This update will be labeled as 1.7.5, an in between of 1.7 and 1.8.
+1.7.3 - 1.7.9 will focus on adding in back logged ideas and polishing or extending upon existing areas. Think stuff like single dungeon revamps or small content drops. The main goals I'd like to hit is a few more dungeon mobs spread throughout existing dungeons. Making some dungeons have puzzles or other interactive stuff to further enhance that specific dungeon. As well as outposts for some of the factions that will hold there own unique rare loot. While also fixing heavy bugs or balance issues.
+
+1.8 - Will add in the last and final dungeon to the mod!
+
+1.9 - Polish and final tuning
+
+2.0 - Porting to newer versions of MC. Targeting 1.20.1 as of now.
 
 
 
