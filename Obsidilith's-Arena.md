@@ -110,6 +110,14 @@
 
 Voidiant Catalyst: A quick laser gun that deals more damage when the user is on fire. Made with a Blaze Rod, a Purpur Block and 3 Voidiant Cores.
 
+<img width="16" height="16" alt="enderphrite_helmet" src="https://github.com/user-attachments/assets/5f2643d1-ef06-462d-8f23-538a50a08ddc" /> Enderphrite Helmet: Each piece in this armor set provides magic damage boost, and a slight colossal weapon damage boost. Helmet is made with 5 Crystalized Purpur.
+
+<img width="16" height="16" alt="enderphrite_chestplate" src="https://github.com/user-attachments/assets/e2eb2351-c4d9-4bad-8bc3-f3d48f89b240" /> Enderphrite Chestplate: Made with 7 Cystalized Purpur and 1 Voidiant Core.
+
+<img width="16" height="16" alt="enderphrite_leggings" src="https://github.com/user-attachments/assets/08ab1945-b676-452c-b8e4-a3ba3c77004e" /> Enderphrite Leggings: Made with 6 Crystalized Purpur and 1 Voidiant Core.
+
+<img width="16" height="16" alt="enderphrite_boots" src="https://github.com/user-attachments/assets/4a4230f8-3f0d-4bfd-bcc4-f460551c7683" /> Enderphrite Boots: Made with 4 Crystalized Purpur.
+
 <img width="16" height="16" alt="voidiant_chestplate" src="https://github.com/user-attachments/assets/e618b072-2e0c-4354-89a7-d9d818bac7ca" /> Voidiant Chestplate: When sustaining enough damage the player will emit particles around them, after that and sneaking you will release a discharge of the energy stored causing damage to all entities within a 3 block radius. Made with a Roh Void Core, 2 Purpur Blocks, and 5 Voidiant Cores.
 
 <img width="16" height="16" alt="obsidian_helmet" src="https://github.com/user-attachments/assets/b58d4cb6-a15e-4015-b15d-94d8cf191a7b" /> Voidic Helmet: When sustained enough damage and sneaking. A fire wave of magic will appear around you in a 5-6 block radius. Made with an Obsidian Heart, 2 Voidiant Cores, and 2 Gold ingots.
