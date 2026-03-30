@@ -69,3 +69,5 @@ Dark Metal Sickle: Crafted with a a Roh Void Core, 2 Dark Metal Plates, and a a 
 
 ![crypt_block](https://github.com/user-attachments/assets/b33486e0-29d1-4b39-91dd-2d0b1c23d799) Block of Dark Metal: Made with 9 Dark Metal Plates.
 
+<img width="16" height="16" alt="coralite" src="https://github.com/user-attachments/assets/42ced23f-223b-428d-bfed-a636aebffa91" /> Coralite: Full block set in preparation for the Cult's dungeon. Only accessible in creative.
+
