@@ -1,1 +1,3 @@
-* Introduction
+# Introduction
+
+Outposts are small mini-dungeon like areas in the mod that usually harbor a specific faction and design in mind. These mini-dungeons are great ways of getting regular mob drops or even getting unique specific loot from them. As some outposts may house a faction's new unique mob or mini-boss within them. Outposts are entirely optional and exist to just flesh out further exploration and help with the rarity of certain mob drops.
