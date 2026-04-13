@@ -15,7 +15,7 @@ Dungeon Rarity: Semi-Common
 
 Important Drops/Loot: Stormvier Ingots, Stormvier Rapier
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Rotten Core or the locate command.
 
 ![2024-11-01_16 18 44](https://github.com/user-attachments/assets/987ae963-e492-485e-b24b-d0653ce09eb5)
 
@@ -67,7 +67,7 @@ Dungeon Rarity: Rare
 
 Important Drops/Loot: Void Thorns, Crystal Fruit
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Void Lily or the locate command.
 
 ![2024-08-21_00 09 33](https://github.com/user-attachments/assets/a87edfc3-7188-473a-9574-55c5c4cc3d53)
 
@@ -89,7 +89,7 @@ Dungeon Rarity: Very Rare
 
 Important Drops/Loot: Galeon Ingots, Novik Plates, Unbridled Souls
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Mysterious Artifact or the locate command.
 
 ![2025-10-21_09 03 48](https://github.com/user-attachments/assets/c2fff717-9728-4281-9017-7d312d23691c)
 
@@ -115,7 +115,7 @@ Dungeon Rarity: Very Rare
 
 Important Drops/Loot: Draugr Ingots, Wyrk Crystals, Ancient Wyrk Anima
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Frozen Soul Star or the locate command.
 
 ![2025-01-22_20 37 08](https://github.com/user-attachments/assets/782c0a1d-94c1-4d4a-bc81-e89a575268e2)
 
@@ -147,7 +147,7 @@ Dungeon Rarity: Very Rare
 
 Important Drops/Loot: Aegyptia Metal Ingots, Idol of the Gladiator, Ancient Bones, Ancient Crystalized Mana
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Desolate Trinket or the locate command.
 
 ![2026-02-09_09 25 09](https://github.com/user-attachments/assets/861fa7b9-4cbf-40b9-9669-fc8b3ff52e60)
 
@@ -185,7 +185,7 @@ Dungeon Rarity: Rare
 
 Important Drops/Loot: Aberrant Mana, Flame Metal Scraps, Enflamed Meat, Incendium Cores, Volactile Pearls
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Spark of Ambition or the locate command.
 
 ![2024-09-14_04 38 55](https://github.com/user-attachments/assets/e146349e-3ef9-43dd-8309-a87aca36047e)
 
@@ -215,7 +215,7 @@ Dungeon Rarity: Rare
 
 Important Drops/Loot: Voidiant Core, Obsidian Heart, Voidclysm Crystal
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Call of the Void or the locate command.
 
 ![image](https://github.com/user-attachments/assets/0ae0bf97-99e6-4d23-b29c-9029008c7fb8)
 
@@ -238,7 +238,7 @@ Dungeon Rarity: Rare
 
 Important Drops/Loot: Ancient Anima
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Soul Star or the locate command.
 
 ![2024-12-03_20 39 52](https://github.com/user-attachments/assets/185edf5a-5bfe-41d9-a4f8-ebad70cc875a)
 
@@ -260,7 +260,7 @@ Dungeon Rarity: Very Rare
 
 Important Drops/Loot: Divine Mana, Litic Ingots, Crumble Berries, Divine Metal Scraps, High Dragon Scales
 
-Has Locator Item Or can be used with a locate command: Yes.
+Structure can be located using a Orb of Light or the locate command.
 
 ![2025-02-11_11 44 12](https://github.com/user-attachments/assets/5693ec24-b69a-4fc6-a143-eee95190269a)
 
