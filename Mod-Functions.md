@@ -35,6 +35,10 @@ Each armor point boost your falter resistance by 0.04.
 
 Each armor toughness point boost your falter resistance by 0.02.
 
+While being faltered, you will be knocked back and locked to look down while the potion effect is active and your movement is restricted. All mobs and players will deal 0 attack damage while being faltered with the exception of magic attacks. You can additionally still block with a shield if you are faltered.
+
+Dealing falter build up depends on weapons from the mod. Either doing special abilities can cause falter build up or heavy weapons can cause great falter build up. When causing a mob from UDA to falter, after the effect ends they will increase there resistance slightly to it but still making it far more likely for heavy weapons to cause faltering.
+
 # Global Events
 This part is mostly too include specific stuff tied to events.
 
