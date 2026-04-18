@@ -20,6 +20,21 @@ This page covers global or things attached to entities such as Boss Scaling.
 
 **Boss Enragement System:** When a boss or mini-boss is below 15% Health, it will get a massive damage increase. Making spotting attacks and patterns more crucial to the player. (Configurable)
 
+# Global Mechanics
+
+This section will mostly cover over areas of the mod that can be used outside of the mod.
+
+## Faltering
+(Coming in 1.7.3)
+
+A new major mechanic that affects combat. Faltering is basically stunning in a bottle. You can falter bosses and mobs and just as likely they can falter you as well. Making dodging and or utilizing a shield more intricate. Every player has a falter resistance, and the base value of a player's falter resistance is 0.5. Which is not high alone, but fear not there is several ways to boost your resistance.
+
+The main hidden way is wearing armor. Armor and armor toughness both boost your falter resistance with armor being the higher priority.
+
+Each armor point boost your falter resistance by 0.04.
+
+Each armor toughness point boost your falter resistance by 0.02.
+
 # Global Events
 This part is mostly too include specific stuff tied to events.
 
