@@ -39,6 +39,8 @@ While being faltered, you will be knocked back and locked to look down while the
 
 Dealing falter build up depends on weapons from the mod. Either doing special abilities can cause falter build up or heavy weapons can cause great falter build up. When causing a mob from UDA to falter, after the effect ends they will increase there resistance slightly to it but still making it far more likely for heavy weapons to cause faltering.
 
+WHILE a mob is faltered it is a opening for you to get a 1.5 damage multiplier on them. This stacks with crits, and other buffs you may have.
+
 # Global Events
 This part is mostly too include specific stuff tied to events.
 
