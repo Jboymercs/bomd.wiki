@@ -225,6 +225,24 @@ Obsidilith's Arena is considered a side dungeon apart from the main progression 
 
 Finding the key is quite easy and will be in one of the side areas apart from the main arena, you'll wanna be looking for the Obsidian Eye to start the boss fight. It is then after reaching the top of the main part connecting it all together where you'll fight [Obsidilith](https://github.com/Jboymercs/bomd/wiki/Obsidilith's-Arena#boss-obsidilith).
 
+## Dark Ruins
+
+Difficulty: Very Hard
+
+Recommended Gear : Diamond (High Enchanted)
+
+Dungeon Location: Every biome that has PLAINS tag.
+
+Dungeon Rarity: Very Rare
+
+Important Drops/Loot: Nightfall Scraps
+
+Structure can be located using a Blood Pendant or the locate command.
+
+![image](https://github.com/user-attachments/assets/0148d01e-733e-43a0-a448-768dea6b301c)
+
+Dark Ruins is considered a side dungeon apart from the main progression but can equally be important in your conquest if you choose to head to one. This dungeon's boss can immediately be started once its night time and the player gets near the dark orb that appears. The orb will only appear during the night time. It is here where you will fight Dauntless, Sword of Night in her full form. Getting the locator item is a different approach, you will have to read on it in the Dark Ruins wiki tab.
+
 
 ## Night Lich's Tower
 
