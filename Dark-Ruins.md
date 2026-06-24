@@ -42,7 +42,19 @@ One Sword Charges - Skull particles will be summoned and every one her melee att
 
 Two Sword Charges - Blood Sigil particles will be summoned and every one of her melee attacks will heal her for 3% of her health. Effect lasts 30 seconds.
 
-Three Sword Charges - Yellow sigil particles will be summoned and a giant sword from the sky will land where the target is standing. The sword will stay in the ground for awhile constantly ringing like a bell. With each ring the swords radius of attack increases. Additionally Dauntless will occasionally have lazers that get summoned by her and her melee attacks will get increased falter damage applied.
+Three Sword Charges - Yellow sigil particles will be summoned and a giant sword from the sky will land where the target is standing. The sword will stay in the ground for awhile constantly ringing like a bell. With each ring the swords radius of attack increases. Additionally Dauntless will occasionally have lasers that get summoned by her and her melee attacks will get increased falter damage applied.
+
+**Dauntless's Rage Mode:**
+Dauntless has a rage mode that gets activated below 50% health. When finishing her melee phase, if the target shes attacking has more than half of there health. She will throw her sword and use her fists as a new way of attacking. It is entirely a new move set from her regular one that is light attacks that are faster. This effect of rage only lasts for 30 seconds before she goes out of it.
+
+Lastly, other attacks that are important is when she is below 25% health. She will gain a new attack that is her doing ground slams. With each ground slam a huge block AOE is summoned and vertical lasers are summoned that circle around her causing havoc. She can repeat this move up to 5 times in a row. 
+
+**Tips:**
+- When Dauntless is in ranged mode, it is best to focus on healing or preparing when she comes back to the ground. It is also best to not focus on shooting her with a bow due to her quick speed and high area of effect projectile attacks.
+- Keep extra distance when Dauntless gets a sword buff activated depending on what you want to and not manage.
+- Attacking her while she is doing her sword ability is a great way to get hits in.
+- Her dropping swords attack predicts player positioning when they spawn, change your direction and movement during that attack.
+
 
 
 
