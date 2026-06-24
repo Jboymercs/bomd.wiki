@@ -29,7 +29,7 @@ Cult of Roh Crypt Guard
 
 **Armor Toughness:** 8
 
-**Drops:** 4-5 Nightfall Scraps
+**Drops:** 4-5 Nightfall Scraps, Blood Pendant (From Dark Void only)
 
 **Behaviour:** The boss will immediately begin combat upon being summoned. This bosses main gimmick is it's fast movements with heavy faltering attacks, and some minor mechanics that help keep the fight on your toes. All [Boss System](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) rules apply.
 
