@@ -33,5 +33,17 @@ Cult of Roh Crypt Guard
 
 **Behaviour:** The boss will immediately begin combat upon being summoned. This bosses main gimmick is it's fast movements with heavy faltering attacks, and some minor mechanics that help keep the fight on your toes. All [Boss System](https://github.com/Jboymercs/bomd/wiki/Mod-Functions#boss-systems) rules apply.
 
-**Attack Pattern:** The Ancient Wyrk uses a lot of AOE attacks for it's close range attacks. While when getting far, the Ancient Wyrk will use a frost bullet barrage or several magic waves. One notable attack used throughout the entire fight is when the boss will get up on its two back legs and then roll in the direction of the player, shooting out small magic waves out of the side of it.
+**Attack Pattern:** Dauntless very much prefers melee and has several ways of doing it. However, after every so often of doing 7-10 melee styled attacks she will fly back into the air and do ranged for 4-6 attacks. She is probably one of the most chaotic fights, throwing various different projectiles at the player and constantly moving. Throughout the fight she will gain new spells such as firing a giant meteor that will launch blocks everywhere on impact. While in melee she'll gain dashes and other movements.
+
+**Dauntless's Sword mechanic:**
+When Dauntless hits a target in melee her sword will gain a charge. Throughout her melee phase she will use her swords ability by striking it in the air and various particles will start circling around her.
+
+One Sword Charges - Skull particles will be summoned and every one her melee attacks will apply Degradation to it's target. Effect lasts 30 seconds.
+
+Two Sword Charges - Blood Sigil particles will be summoned and every one of her melee attacks will heal her for 3% of her health. Effect lasts 30 seconds.
+
+Three Sword Charges - Yellow sigil particles will be summoned and a giant sword from the sky will land where the target is standing. The sword will stay in the ground for awhile constantly ringing like a bell. With each ring the swords radius of attack increases. Additionally Dauntless will occasionally have lazers that get summoned by her and her melee attacks will get increased falter damage applied.
+
+
+
 
