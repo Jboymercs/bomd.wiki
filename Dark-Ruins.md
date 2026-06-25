@@ -55,6 +55,33 @@ Lastly, other attacks that are important is when she is below 25% health. She wi
 - Attacking her while she is doing her sword ability is a great way to get hits in.
 - Her dropping swords attack predicts player positioning when they spawn, change your direction and movement during that attack.
 
+# Items
+
+![midnight_void](https://github.com/user-attachments/assets/dceb9b3f-0a56-4d30-a997-b7a7f0f5cf1b) Midnight Void: Allows summoning of the Dark Void entity that will spawn waves of the cult with a 50% chance of the boss at the end.
+
+![blood_pendant](https://github.com/user-attachments/assets/1b2a3e10-4c6c-4116-8485-31cf6aefbfdc) Blood Pendant: Dropped from Dauntless summoned from a Dark Void. Used to locate the Dark Ruins.
+
+![nightfall_scrap_wiki](https://github.com/user-attachments/assets/8abe7942-2ae4-4df2-8093-183ecfb1ae66) Nightfall Scraps: Dropped from Dauntless when slain in the Dark Ruins. Used to make her reward items.
+
+![pistol_trinket](https://github.com/user-attachments/assets/d4ef13ec-049e-4e99-ab2a-607bccb6bce7) Pocket Pistol: Made with 1 Nightfall Scrap, and 4 Roh Void Mana. Trinket that allows the user to shoot a high powered laser at a delay.
+
+Nightfall Sword: Made with 2 Nightfall Scraps, 4 Gold ingots, and a Roh Void Man. Allows the user to have 3 different abilities depending on how many times they hit a mob.
+
+One hits - Do a quick ground slam shooting blocks in the air.
+
+Two hits - Summon a barrage of lasers before you.
+
+Three hits - Summon 3 vertical lasers that circle around your position.
+
+Nightfall Gauntlet: Made with 1 Nightfall scrap, 1 Crypt Plate, and Aberrant mana. A fast melee weapon that launches a fist using its ability. Having one in the offhand allows your weapon to cause bleed to the target and deal increased projectile damage.
+
+![nightfall_helmet](https://github.com/user-attachments/assets/a5510fac-821d-42ef-85fe-843d11a96955) Nightfall helmet: Made with  2 Nightfall Scraps, 2 Crypt Plates, and a Roh Void Mana. Adds 15% Faltering and Magic resistance. Also increases Nightfall Swords weapon potency.
+
+![nightfall_chestplate](https://github.com/user-attachments/assets/45bd488e-bd8d-4d24-8124-f5eb90175b61) Nightfall Chestplate: Made with 2 Nightfall Scraps, 3 Crypt Plates, and 3 Roh Void Mana. Increases default speed, and increases damage when using colossal weapons. It also has a 10% chance the last mob that attacked you will have a laser summoned upon them.
+
+
+
+
 
 
 
