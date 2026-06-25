@@ -8,13 +8,13 @@ By using the bottle there is a 50% chance that the last wave will be a boss. Whe
 
 Mobs this object summons
 
-Common
-Spider
-Cult of Roh Assassin
+**Common**
+- Spider
+- Cult of Roh Assassin
 
-Elite
-Cult of Roh Sorcerer
-Cult of Roh Crypt Guard
+**Elite**
+- Cult of Roh Sorcerer
+- Cult of Roh Crypt Guard
 
 # (Boss) Dauntless, Sword of Night
 
