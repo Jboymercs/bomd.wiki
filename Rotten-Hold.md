@@ -32,7 +32,7 @@
 
 # (Boss) Fallen Stormvier
 
-![2025-01-23_14 52 07](https://github.com/user-attachments/assets/b73d6df5-5281-4d94-8272-7f6f6d91633b)
+![rot_boss](https://github.com/user-attachments/assets/5d83ac9b-dad8-4982-ba66-f6ff4a4db1ac)
 
 **Health:** 180
 
@@ -46,7 +46,7 @@
 
 **Attack Pattern:** The first phase of the Fallen Stormvier mostly consists of attacks similar to the Galvonizer, with the addition of a small AOE attack. Where the boss will bring its arms in and green particles will emit from the boss before spreading its arms and dealing damage and knocking any players away from it. The range of this AOE is roughly 3 blocks from the boss.
 
-![2025-01-19_22 55 21](https://github.com/user-attachments/assets/3e0e5937-601f-433f-82ab-d3d3e15324a4)
+![revamped_rot_boss](https://github.com/user-attachments/assets/1c75012d-e15d-4eb2-b3c2-1037e079a287)
 
 **Second Phase:** Second phase begins just when the boss is below 60% Health. The boss will pause and do an animation. The boss cannot be hurt during this animation. Once the animation is over the boss will have some new moves. Mainly noting the AOE talked of earlier will now have a ring of spikes far from the boss. As the boss will use several different attacks utilizing these spikes. These spikes are dodgaeble by simply jumping a split second after seeing them. The boss will also have added moves to it's previous combo, using it's other arm you will hear a tune play to indicate that the boss is deviating from that combo.
 
