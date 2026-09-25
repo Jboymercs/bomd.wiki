@@ -78,7 +78,7 @@ The following is a page of upcoming and or previous updates to atleast Version 1
 
 # Upcoming Updates
 
-1.7.3 - 1.7.9 will focus on adding in back logged ideas and polishing or extending upon existing areas. Think stuff like single dungeon revamps or small content drops. The main goals I'd like to hit is a few more dungeon mobs spread throughout existing dungeons. Making some dungeons have puzzles or other interactive stuff to further enhance that specific dungeon. As well as outposts for some of the factions that will hold there own unique rare loot. While also fixing heavy bugs or balance issues.
+1.7.6 - 1.7.9 will focus on adding in back logged ideas and polishing or extending upon existing areas. Think stuff like single dungeon revamps or small content drops. The main goals I'd like to hit is a few more dungeon mobs spread throughout existing dungeons. Making some dungeons have puzzles or other interactive stuff to further enhance that specific dungeon. As well as outposts for some of the factions that will hold there own unique rare loot. While also fixing heavy bugs or balance issues.
 
 1.8 - Will add in the last and final dungeon to the mod!
 
