@@ -75,6 +75,7 @@ The following is a page of upcoming and or previous updates to atleast Version 1
 * Adds more trinkets and Aspect styled of trinkets. Aspects enhance a certain playstyle whether it's being a spearman or using a bow. They'll enhance the prowess of that style.
 * Adds Aspect Forges, these forges can spawn in any dungeon with a set aspect that can be made from them. To find a blank one you must seek out a small structure called the AspectTemple.
 * Revamps the Rotten Hold dungeon. All mobs getting a fresh look and new items to be made from there. 
+* Adds the Boss Player Lives system, see Mod Functions for details.
 
 # Upcoming Updates
 
