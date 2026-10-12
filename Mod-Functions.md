@@ -20,6 +20,8 @@ This page covers global or things attached to entities such as Boss Scaling.
 
 **Boss Enragement System:** When a boss or mini-boss is below 15% Health, it will get a massive damage increase. Making spotting attacks and patterns more crucial to the player. (Configurable)
 
+**Boss Player Lives: (1.7.5 Only)** When a player starts a boss fight, a indicator will appear below the boss bar with a skull and a number. This indicates the amount of lives the player has before the boss fully resets. For Singleplayer it will always be 1. However for multiplayer, it adds to the lives per player around when starting the boss fight. Best to not leave your mage unguarded as they could cost you the fight! This system was designed to add more difficulty to the bosses and make it more strategic.
+
 # Global Mechanics
 
 This section will mostly cover over areas of the mod that can be used outside of the mod.
